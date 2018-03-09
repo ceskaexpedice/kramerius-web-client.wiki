@@ -11,7 +11,7 @@ V souboru u `/assets/globals.js` nastavte proměnné
 2. **APP_GLOBAL.logo** Logo na hlavní stránce a v navbaru, např. 'http://registr.digitalniknihovna.cz/libraries/mzk/logo'
 3. **APP_GLOBAL.url** Url Krameria, např. 'https://kramerius.mzk.cz'
 4. **APP_GLOBAL.ga** Google Analytics Tracking Id, např. 'UA-65303593-14'
-5. **APP_GLOBAL.joinedDoctypes** true/false hodnota závisla na verzi solru. Bude doplněno kdy co použít. Zatím vycházejte z pravidla: pokud jsem v posledním půl roce upgradoval solr, pak true, jinak false.
+5. **APP_GLOBAL.joinedDoctypes** Pokud máte solr ve verzi 6 a vyšši, pak _true_, jinak _false_.
 
 ## Konfigurace web serveru
 Je potřeba přesměrovat všechny requesty na neexistující stránky na stránku /index.html (aplikace se ve skutečnosti skládá pouze z této jediné stránky).
