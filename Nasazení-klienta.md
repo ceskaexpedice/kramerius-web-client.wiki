@@ -1,0 +1,68 @@
+# Nasazení klienta
+
+## Instalace
+1. Stáhněte zip archiv
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v0.1.0-beta/kramerius-web-client.zip)
+2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klinta.
+
+## Konfigurace klienta
+V souboru u `/assets/globals.js` nastavte proměnné
+1. **APP_GLOBAL.title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
+2. **APP_GLOBAL.logo** Logo na hlavní stránce a v navbaru, např. 'http://registr.digitalniknihovna.cz/libraries/mzk/logo'
+3. **APP_GLOBAL.url** Url Krameria, např. 'https://kramerius.mzk.cz'
+4. **APP_GLOBAL.ga** Google Analytics Tracking Id, např. 'UA-65303593-14'
+5. **APP_GLOBAL.joinedDoctypes** true/false hodnota závisla na verzi solru. Bude doplněno kdy co použít. Zatím vycházejte z pravidla: pokud jsem v posledním půl roce upgradoval solr, pak true, jinak false.
+
+## Konfigurace web serveru
+Je potřeba přesměrovat všechny requesty na neexistující stránky na stránku /index.html (aplikace se ve skutečnosti skládá pouze z této jediné stránky).
+
+
+
+
+
+### Apache
+V adresáři s aplikací vytvořit soubor .htaccess s následujícím obsahem
+
+```
+RewriteEngine On
+
+# If the request is a file, folder or symlink that exists, serve it up
+RewriteCond %{REQUEST_FILENAME} -s [OR]
+RewriteCond %{REQUEST_FILENAME} -l [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^(.+)$ - [S=1]
+
+# otherwise, serve your index.html app
+RewriteRule ^(.+)$ /index.html
+```
+
+### Nginx
+V /etc/nginx/sites-enabled/default
+Přidat do definice serveru:
+
+```
+location / {
+  try_files $uri $uri/ /index.html;
+}
+```
+
+Např.
+```
+server {
+  listen 80 default_server;
+  listen [::]:80 default_server;
+  root /home/kramerius/client;
+  index index.html;
+  server_name kramerius.example.com;
+  location / {
+    try_files $uri $uri/ /index.html;
+  }
+}
+```
+
+
+
+
+
+
+
