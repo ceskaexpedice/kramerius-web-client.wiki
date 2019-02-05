@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.2.1/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.2.3/kramerius-web-client.zip)
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klinta.
 
 ## Konfigurace klienta
@@ -14,8 +14,10 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 4. **APP_GLOBAL.enablePeriodicalIsssuesCalendarLayout** (true|false) Povolit/zakázat zobrazení přes kalenář u seznamu čísel
 5. **APP_GLOBAL.defaultPeriodicalVolumesLayout** (grid|years) Výchozí zobrazení u seznamu ročníků
 6. **APP_GLOBAL.defaultPeriodicalIssuesLayout** (grid|calendar) Výchozí zobrazení u seznamu čísel
-7. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
-8. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
+7. **APP_GLOBAL.dnnt** (true|false) DNNT
+8. **APP_GLOBAL.bigHomeLogo** (true|false) Velké logo na hlavní stránce
+9. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
+10. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     a. **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
@@ -26,13 +28,17 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     d. **url** Url Krameria, např. 'https://kramerius.mzk.cz'
 
-    e. **richCollections** Vlastní stránka pro seznam sbírek (vyžaduje přidělení obrázků a popisů ke sbírkám).
+    e. **richCollections** (true|false) Vlastní stránka pro seznam sbírek (vyžaduje přidělení obrázků a popisů ke sbírkám).
 
-    f. **joinedDoctypes** Pokud máte solr ve verzi 6 a vyšši, pak _true_, jinak _false_.
+    f. **joinedDoctypes** (true|false) Pokud máte solr ve verzi 6 a vyšši, pak _true_, jinak _false_.
+    
+    g. **lemmatization** (true|false) Kramerius podporuje lemmatizaci.
+    
+    h. **iiif** (true|false) Kramerius podporuje IIIF Image API.
 
-    g. **doctypes** , seznam typů dokumentu u hledání, např ['monograph', 'periodical', 'map', 'sheetmusic']
+    i. **doctypes** seznam typů dokumentu u hledání, např ['monograph', 'periodical', 'map', 'sheetmusic']
 
-    h. **filters** , seznam polí které lze procházet a filtrovat, např ['accessibility', 'doctypes', 'authors', 'keywords', 'collections', 'locations', 'languages']
+    j. **filters** , seznam polí které lze procházet a filtrovat, např ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
 
 ## Konfigurace web serveru
 Je potřeba přesměrovat všechny requesty na neexistující stránky na stránku /index.html (aplikace se ve skutečnosti skládá pouze z této jediné stránky).
