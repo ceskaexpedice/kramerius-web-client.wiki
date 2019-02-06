@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.2.3/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.2.4/kramerius-web-client.zip)
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klinta.
 
 ## Konfigurace klienta
@@ -17,7 +17,8 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 7. **APP_GLOBAL.dnnt** (true|false) DNNT
 8. **APP_GLOBAL.bigHomeLogo** (true|false) Velké logo na hlavní stránce
 9. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
-10. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
+10. **APP_GLOBAL.aboutPage** Viz níž *Stránka s informacemi*
+11. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     a. **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
@@ -40,9 +41,63 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     j. **filters** , seznam polí které lze procházet a filtrovat, např ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
 
+
+### Stránka s informacemi
+V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtine a angličtině:
+```
+APP_GLOBAL.aboutPage: {
+    cs: '/assets/pages/about.cs.html',
+    en: '/assets/pages/about.en.html',
+}
+```
+Součástí klienta jsou ukázkové soubory pro NKP a KNAV
+* /assets/pages/knav.about.cs.html
+* /assets/pages/knav.about.en.html
+* /assets/pages/nkp.about.cs.html
+* /assets/pages/nkp.about.en.html
+
+Používejte jen základní html tagy (h3,h4,h5,p,a,i,b, ...) pro definici struktury a obsahu. Dokument nestylujte, zobrazení nechte na klientovi.
+
+Stránka s informacemi není povinná. Pokud v konfiguraci **APP_GLOBAL.aboutPage** neuvedete, pak v toolbaru odkaz na informace nebude.
+
+### Příklad konfigurace
+
+```
+var APP_GLOBAL = {
+  share_url: "http://mzk.kramerius.rychtar.cloud/uuid/${UUID}",
+  ga: 'UA-65303593-14',
+  enablePeriodicalVolumesYearsLayout: true, 
+  enablePeriodicalIsssuesCalendarLayout: true,
+  defaultPeriodicalVolumesLayout: "years"
+  defaultPeriodicalIssuesLayout: "calendar"
+  publicFilterDefault: false,
+  dnnt: false,
+  bigHomeLogo: false,
+  aboutPage: {
+    cs: '/assets/pages/mzk.about.cs.html',
+    en: '/assets/pages/mzk.about.en.html',
+  },
+  krameriusList: [
+    {
+      title: 'Moravská zemská knihovna',
+      code: 'mzk',
+      logo: 'https://registr.digitalniknihovna.cz/libraries/mzk/logo',
+      url: 'https://kramerius.mzk.cz',
+      richCollections: true,
+      joinedDoctypes: true,
+      lemmatization: false,
+      iiif: true,
+      doctypes: ['monograph', 'periodical', 'map', 'graphic', 'archive', 'manuscript', 'soundrecording', 'sheetmusic'],
+      filters: ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
+    }
+  ]
+}
+
+```
+
+
 ## Konfigurace web serveru
 Je potřeba přesměrovat všechny requesty na neexistující stránky na stránku /index.html (aplikace se ve skutečnosti skládá pouze z této jediné stránky).
-
 
 ### Apache
 V adresáři s aplikací vytvořit soubor .htaccess s následujícím obsahem
