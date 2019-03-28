@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.2.4/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.2.6/kramerius-web-client.zip)
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klinta.
 
 ## Konfigurace klienta
@@ -25,21 +25,23 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     b. **code** Kód Krameria použitý v režimu více Krameriů, např. 'mzk'
 
-    c. **logo** Logo na hlavní stránce a v navbaru, např. 'http://registr.digitalniknihovna.cz/libraries/mzk/logo'
+    c. **logo** Logo v navbaru, např. 'http://registr.digitalniknihovna.cz/libraries/mzk/logo'
 
-    d. **url** Url Krameria, např. 'https://kramerius.mzk.cz'
+    d. **logoHome** Logo na hlavní stránce (pokud není použito, použije se **logo**)
 
-    e. **richCollections** (true|false) Vlastní stránka pro seznam sbírek (vyžaduje přidělení obrázků a popisů ke sbírkám).
+    e. **url** Url Krameria, např. 'https://kramerius.mzk.cz'
 
-    f. **joinedDoctypes** (true|false) Pokud máte solr ve verzi 6 a vyšši, pak _true_, jinak _false_.
+    f. **richCollections** (true|false) Vlastní stránka pro seznam sbírek (vyžaduje přidělení obrázků a popisů ke sbírkám).
+
+    g. **joinedDoctypes** (true|false) Pokud máte solr ve verzi 6 a vyšši, pak _true_, jinak _false_.
     
-    g. **lemmatization** (true|false) Kramerius podporuje lemmatizaci.
+    h. **lemmatization** (true|false) Kramerius podporuje lemmatizaci.
     
-    h. **iiif** (true|false) Kramerius podporuje IIIF Image API.
+    i. **iiif** (true|false) Kramerius podporuje IIIF Image API.
 
-    i. **doctypes** seznam typů dokumentu u hledání, např ['monograph', 'periodical', 'map', 'sheetmusic']
+    j. **doctypes** seznam typů dokumentu u hledání, např ['monograph', 'periodical', 'map', 'sheetmusic']
 
-    j. **filters** , seznam polí které lze procházet a filtrovat, např ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
+    k. **filters** , seznam polí které lze procházet a filtrovat, např ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
 
 
 ### Stránka s informacemi
