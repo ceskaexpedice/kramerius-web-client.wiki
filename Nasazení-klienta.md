@@ -2,11 +2,18 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.2.6/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.2.7/kramerius-web-client.zip)
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klinta.
 
 ## Konfigurace klienta
-V souboru u `/assets/globals.js` nastavte proměnné
+Ve složce `/assets/` vytvořte složku `shared`, kde budete mít všechny vlastní lokální soubory, zejména:
+*  `/assets/shared/favicon.ico` - favicon webu
+* `/assets/shared/style.css` - vlastní styly. Pokud možno nepoužívejte pro přestylování aplikace, ale pro stylování vlastních stránek (stránka s informacemi, patička)
+*  `/assets/shared/globals.js` - konfigurační soubor
+
+### globals.js
+
+V souboru u `/assets/shared/globals.js` nastavte proměnné
 1. **APP_GLOBAL.share_url** Šablona pro persistentní odkazy, např. http://mzk.kramerius.rychtar.cloud/uuid/${UUID}, není-li vyplněno, použije se DOMENA_KLIENTA/uuid/${UUID}. Pokud nemáte klinta v rootu, pak použijte DOMENA_KLIENTA/CESTA_KE_KLIENTOVI/uuid/${UUID}.
 Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rychtar.cloud/${KRAMERIUS}/uuid/${UUID}
 2. **APP_GLOBAL.ga** Google Analytics Tracking Id, např. 'UA-65303593-14'
@@ -16,9 +23,11 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 6. **APP_GLOBAL.defaultPeriodicalIssuesLayout** (grid|calendar) Výchozí zobrazení u seznamu čísel
 7. **APP_GLOBAL.dnnt** (true|false) DNNT
 8. **APP_GLOBAL.bigHomeLogo** (true|false) Velké logo na hlavní stránce
-9. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
-10. **APP_GLOBAL.aboutPage** Viz níž *Stránka s informacemi*
-11. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
+9. **APP_GLOBAL.hideHomeTitle** (true|false) Pokud true, pak se skryje název na hlavní stránce (pouze v kombinaci s velkým logem a jedním Krameriem)
+10. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
+11. **APP_GLOBAL.aboutPage** Viz níž *Stránka s informacemi*
+12. **APP_GLOBAL.footer** Viz níž *Patička na hlavní stráce*
+13. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     a. **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
@@ -39,28 +48,34 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
     
     i. **iiif** (true|false) Kramerius podporuje IIIF Image API.
 
-    j. **doctypes** seznam typů dokumentu u hledání, např ['monograph', 'periodical', 'map', 'sheetmusic']
+    j. **customRightMessage** (true|false) Používat *rightMsg* hlášku z Krameria u neveřejného dokumentu.
 
-    k. **filters** , seznam polí které lze procházet a filtrovat, např ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
+    k. **doctypes** seznam typů dokumentu u hledání, např ['monograph', 'periodical', 'map', 'sheetmusic']
+
+    l. **filters** , seznam polí které lze procházet a filtrovat, např ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
 
 
 ### Stránka s informacemi
 V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtine a angličtině:
 ```
 APP_GLOBAL.aboutPage: {
-    cs: '/assets/pages/about.cs.html',
-    en: '/assets/pages/about.en.html',
+    cs: '/assets/shared/about.cs.html',
+    en: '/assets/shared/about.en.html',
 }
 ```
-Součástí klienta jsou ukázkové soubory pro NKP a KNAV
-* /assets/pages/knav.about.cs.html
-* /assets/pages/knav.about.en.html
-* /assets/pages/nkp.about.cs.html
-* /assets/pages/nkp.about.en.html
-
 Používejte jen základní html tagy (h3,h4,h5,p,a,i,b, ...) pro definici struktury a obsahu. Dokument nestylujte, zobrazení nechte na klientovi.
 
 Stránka s informacemi není povinná. Pokud v konfiguraci **APP_GLOBAL.aboutPage** neuvedete, pak v toolbaru odkaz na informace nebude.
+
+### Patička na hlavní stráce
+V konfiguraci klienta se nastaví cesty k html souborům pro patičku na hlavní stráce v češtine a angličtině:
+```
+APP_GLOBAL.footer: {
+    cs: '/assets/shared/footer.cs.html',
+    en: '/assets/shared/footer.en.html',
+}
+```
+Patička na hlavní stráce není povinná. Pokud patičku nechcete, pak v konfiguraci **APP_GLOBAL.footer** nevyplňujte.
 
 ### Příklad konfigurace
 
@@ -75,9 +90,14 @@ var APP_GLOBAL = {
   publicFilterDefault: false,
   dnnt: false,
   bigHomeLogo: false,
+  hideHomeTitle: false,
   aboutPage: {
-    cs: '/assets/pages/mzk.about.cs.html',
-    en: '/assets/pages/mzk.about.en.html',
+    cs: '/assets/shared/about.cs.html',
+    en: '/assets/shared/about.en.html',
+  },
+  footer: {
+    cs: '/assets/shared/footer.cs.html',
+    en: '/assets/shared/footer.en.html',
   },
   krameriusList: [
     {
@@ -89,6 +109,7 @@ var APP_GLOBAL = {
       joinedDoctypes: true,
       lemmatization: false,
       iiif: true,
+      customRightMessage: true,
       doctypes: ['monograph', 'periodical', 'map', 'graphic', 'archive', 'manuscript', 'soundrecording', 'sheetmusic'],
       filters: ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
     }
