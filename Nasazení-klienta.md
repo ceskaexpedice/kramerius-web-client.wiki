@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.2.11/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.2.12/kramerius-web-client.zip)
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klinta.
 
 ## Konfigurace klienta
