@@ -54,6 +54,9 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     l. **filters** , seznam polí které lze procházet a filtrovat, např ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
 
+    m. **dnntFilter**  (true|false) Filtr **Díla nedostupná na trhu** u Dostupnosti
+
+    n. **originLink**  (true|false) Odkaz na **Původ titulu**
 
 ### Stránka s informacemi
 V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtine a angličtině:
