@@ -4,7 +4,7 @@
 1. Stáhněte zip archiv
 [zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.3.0/kramerius-web-client.zip)
 
-2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klinta.
+2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klienta.
 
 ## Konfigurace klienta
 Ve složce `/assets/` vytvořte složku `shared`, kde budete mít všechny vlastní lokální soubory, zejména:
@@ -15,7 +15,7 @@ Ve složce `/assets/` vytvořte složku `shared`, kde budete mít všechny vlast
 ### globals.js
 
 V souboru u `/assets/shared/globals.js` nastavte proměnné
-1. **APP_GLOBAL.share_url** Šablona pro persistentní odkazy, např. http://mzk.kramerius.rychtar.cloud/uuid/${UUID}, není-li vyplněno, použije se DOMENA_KLIENTA/uuid/${UUID}. Pokud nemáte klinta v rootu, pak použijte DOMENA_KLIENTA/CESTA_KE_KLIENTOVI/uuid/${UUID}.
+1. **APP_GLOBAL.share_url** Šablona pro persistentní odkazy, např. http://mzk.kramerius.rychtar.cloud/uuid/${UUID}, není-li vyplněno, použije se DOMENA_KLIENTA/uuid/${UUID}. Pokud nemáte klienta v rootu, pak použijte DOMENA_KLIENTA/CESTA_KE_KLIENTOVI/uuid/${UUID}.
 Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rychtar.cloud/${KRAMERIUS}/uuid/${UUID}
 2. **APP_GLOBAL.ga** Google Analytics Tracking Id, např. 'UA-65303593-14'
 3. **APP_GLOBAL.enablePeriodicalVolumesYearsLayout** (true|false) Povolit/zakázat zobrazení přes roky u seznamu ročníků
