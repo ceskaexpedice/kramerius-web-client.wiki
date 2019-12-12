@@ -89,8 +89,8 @@ var APP_GLOBAL = {
   ga: 'UA-65303593-14',
   enablePeriodicalVolumesYearsLayout: true, 
   enablePeriodicalIsssuesCalendarLayout: true,
-  defaultPeriodicalVolumesLayout: "years"
-  defaultPeriodicalIssuesLayout: "calendar"
+  defaultPeriodicalVolumesLayout: "years",
+  defaultPeriodicalIssuesLayout: "calendar",
   publicFilterDefault: false,
   dnnt: false,
   bigHomeLogo: false,
