@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.4.0/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.5.0/kramerius-web-client.zip)
 
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klienta.
 
@@ -19,7 +19,7 @@ V souboru u `/assets/shared/globals.js` nastavte proměnné
 Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rychtar.cloud/${KRAMERIUS}/uuid/${UUID}
 2. **APP_GLOBAL.ga** Google Analytics Tracking Id, např. 'UA-65303593-14'
 3. **APP_GLOBAL.enablePeriodicalVolumesYearsLayout** (true|false) Povolit/zakázat zobrazení přes roky u seznamu ročníků
-4. **APP_GLOBAL.enablePeriodicalIsssuesCalendarLayout** (true|false) Povolit/zakázat zobrazení přes kalenář u seznamu čísel
+4. **APP_GLOBAL.enablePeriodicalIsssuesCalendarLayout** (true|false) Povolit/zakázat zobrazení přes kalendář u seznamu čísel
 5. **APP_GLOBAL.defaultPeriodicalVolumesLayout** (grid|years) Výchozí zobrazení u seznamu ročníků
 6. **APP_GLOBAL.defaultPeriodicalIssuesLayout** (grid|calendar) Výchozí zobrazení u seznamu čísel
 7. **APP_GLOBAL.dnnt** (true|false) DNNT
@@ -27,7 +27,7 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 9. **APP_GLOBAL.hideHomeTitle** (true|false) Pokud true, pak se skryje název na hlavní stránce (pouze v kombinaci s velkým logem a jedním Krameriem)
 10. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
 11. **APP_GLOBAL.aboutPage** Viz níž *Stránka s informacemi*
-12. **APP_GLOBAL.footer** Viz níž *Patička na hlavní stráce*
+12. **APP_GLOBAL.footer** Viz níž *Patička na hlavní stránce*
 13. **APP_GLOBAL.advancedSearch** (true|false) Pokročilé vyhledávání *(EXPERIMENTÁLNÍ)*
 14. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
@@ -44,7 +44,7 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     f. **richCollections** (true|false) Vlastní stránka pro seznam sbírek (vyžaduje přidělení obrázků a popisů ke sbírkám).
 
-    g. **joinedDoctypes** (true|false) Pokud máte solr ve verzi 6 a vyšši, pak _true_, jinak _false_.
+    g. **joinedDoctypes** (true|false) Pokud máte solr ve verzi 6 a vyšší, pak _true_, jinak _false_.
     
     h. **lemmatization** (true|false) Kramerius podporuje lemmatizaci.
     
@@ -52,28 +52,28 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     j. **customRightMessage** (true|false) Používat *rightMsg* hlášku z Krameria u neveřejného dokumentu.
 
-    k. **doctypes** seznam typů dokumentu u hledání, např ['monograph', 'periodical', 'map', 'sheetmusic']
+    k. **doctypes** seznam typů dokumentu u hledání, např. ['monograph', 'periodical', 'map', 'sheetmusic']
 
-    l. **filters** , seznam polí které lze procházet a filtrovat, např ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
+    l. **filters** , seznam polí které lze procházet a filtrovat, např. ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
 
     m. **dnntFilter**  (true|false) Filtr **Díla nedostupná na trhu** u Dostupnosti
 
     n. **originLink**  (true|false) Odkaz na **Původ titulu**
 
 ### Stránka s informacemi
-V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtine a angličtině:
+V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtině a angličtině:
 ```
 APP_GLOBAL.aboutPage: {
     cs: '/assets/shared/about.cs.html',
-    en: '/assets/shared/about.en.html',
+    en: '/assets/shared/about.en.html'
 }
 ```
 Používejte jen základní html tagy (h3,h4,h5,p,a,i,b, ...) pro definici struktury a obsahu. Dokument nestylujte, zobrazení nechte na klientovi.
 
 Stránka s informacemi není povinná. Pokud v konfiguraci **APP_GLOBAL.aboutPage** neuvedete, pak v toolbaru odkaz na informace nebude.
 
-### Patička na hlavní stráce
-V konfiguraci klienta se nastaví cesty k html souborům pro patičku na hlavní stráce v češtine a angličtině:
+### Patička na hlavní stránce
+V konfiguraci klienta se nastaví cesty k html souborům pro patičku na hlavní stránce v češtině a angličtině:
 ```
 APP_GLOBAL.footer: {
     cs: '/assets/shared/footer.cs.html',
@@ -98,11 +98,11 @@ var APP_GLOBAL = {
   hideHomeTitle: false,
   aboutPage: {
     cs: '/assets/shared/about.cs.html',
-    en: '/assets/shared/about.en.html',
+    en: '/assets/shared/about.en.html'
   },
   footer: {
     cs: '/assets/shared/footer.cs.html',
-    en: '/assets/shared/footer.en.html',
+    en: '/assets/shared/footer.en.html'
   },
   krameriusList: [
     {
