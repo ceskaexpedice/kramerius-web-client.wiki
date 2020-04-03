@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.5.3/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.7.1/kramerius-web-client.zip)
 
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klienta.
 
@@ -27,9 +27,20 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 9. **APP_GLOBAL.hideHomeTitle** (true|false) Pokud true, pak se skryje název na hlavní stránce (pouze v kombinaci s velkým logem a jedním Krameriem)
 10. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
 11. **APP_GLOBAL.aboutPage** Viz níž *Stránka s informacemi*
-12. **APP_GLOBAL.footer** Viz níž *Patička na hlavní stránce*
-13. **APP_GLOBAL.advancedSearch** (true|false) Pokročilé vyhledávání *(EXPERIMENTÁLNÍ)*
-14. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
+12. **APP_GLOBAL.faqPage** Viz níž *Stránka s FAQ*
+13. **APP_GLOBAL.footer** Viz níž *Patička na hlavní stránce*
+14. **APP_GLOBAL.advancedSearch** (true|false) Pokročilé vyhledávání *(EXPERIMENTÁLNÍ)*
+15. **APP_GLOBAL.newestAll** (true|false) Na hlavní stránce v záložce *Nejnovější* se zobrazí i neveřejné dokumenty
+16. **APP_GLOBAL.showMetadata** ('allways'|'never'|'public') Viditelnost tlačítka pro zobrazení metadata
+17. **APP_GLOBAL.showCitation** ('allways'|'never'|'public') Viditelnost tlačítka pro zobrazení citace
+18. **APP_GLOBAL.showSharing** ('allways'|'never'|'public') Viditelnost tlačítka pro zobrazení sdílení
+19. **APP_GLOBAL.showPdfGeneration** ('allways'|'never'|'public') Viditelnost tlačítka pro stažení PDF
+20. **APP_GLOBAL.showPrintPreparation** ('allways'|'never'|'public') Viditelnost tlačítka pro přípravu k tisku
+21. **APP_GLOBAL.showPageJpeg** ('allways'|'never'|'public') Viditelnost tlačítka pro zobrazení JPEG stránky
+22. **APP_GLOBAL.showPageOcr** ('allways'|'never'|'public') Viditelnost tlačítka pro zobrazení TXT stránky
+23. **APP_GLOBAL.showTextSelection** ('allways'|'never'|'public') Viditelnost tlačítka pro výběr textu na stránce
+24. **APP_GLOBAL.showImageCrop** ('allways'|'never'|'public') Viditelnost tlačítka pro výřez obrázku
+25. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     a. **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
@@ -60,6 +71,10 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     n. **originLink**  (true|false) Odkaz na **Původ titulu**
 
+    o. **hiddenLocks**  (true|false) Schování zámečků
+
+    p. **mapSearch**  (true|false) Možnost použít hledání přes pozici na mapě
+
 ### Stránka s informacemi
 V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtině a angličtině:
 ```
@@ -71,6 +86,18 @@ APP_GLOBAL.aboutPage: {
 Používejte jen základní html tagy (h3,h4,h5,p,a,i,b, ...) pro definici struktury a obsahu. Dokument nestylujte, zobrazení nechte na klientovi.
 
 Stránka s informacemi není povinná. Pokud v konfiguraci **APP_GLOBAL.aboutPage** neuvedete, pak v toolbaru odkaz na informace nebude.
+
+### Stránka s FAQ
+V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtině a angličtině:
+```
+APP_GLOBAL.aboutPage: {
+    cs: '/assets/shared/faq.cs.html',
+    en: '/assets/shared/faq.en.html'
+}
+```
+Používejte jen základní html tagy (h3,h4,h5,p,a,i,b, ...) pro definici struktury a obsahu. Dokument nestylujte, zobrazení nechte na klientovi.
+
+Stránka s FAQ není povinná. Pokud v konfiguraci **APP_GLOBAL.faqPage** neuvedete, pak v toolbaru odkaz na FAQ nebude.
 
 ### Patička na hlavní stránce
 V konfiguraci klienta se nastaví cesty k html souborům pro patičku na hlavní stránce v češtině a angličtině:
@@ -100,10 +127,23 @@ var APP_GLOBAL = {
     cs: '/assets/shared/about.cs.html',
     en: '/assets/shared/about.en.html'
   },
+  fawPage: {
+    cs: '/assets/shared/faq.cs.html',
+    en: '/assets/shared/faq.en.html'
+  },
   footer: {
     cs: '/assets/shared/footer.cs.html',
     en: '/assets/shared/footer.en.html'
   },
+  showMetadata: 'allways', // allways | never | public
+  showCitation: 'allways', // allways | never | public
+  showSharing: 'allways', // allways | never | public
+  showPdfGeneration: 'allways', // allways | never | public
+  showPrintPreparation: 'allways', // allways | never | public
+  showPageJpeg: 'allways', // allways | never | public
+  showPageOcr: 'allways', // allways | never | public
+  showTextSelection: 'allways', // allways | never | public
+  showImageCrop: 'allways', // allways | never | public
   krameriusList: [
     {
       title: 'Moravská zemská knihovna',
