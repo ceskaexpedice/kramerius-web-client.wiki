@@ -44,36 +44,38 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     a. **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
-
-    b. **code** Kód Krameria použitý v režimu více Krameriů, např. 'mzk'
-
-    c. **logo** Logo v navbaru, např. 'http://registr.digitalniknihovna.cz/libraries/mzk/logo'
-
-    d. **logoHome** Logo na hlavní stránce (pokud není použito, použije se **logo**)
-
-    e. **url** Url Krameria, např. 'https://kramerius.mzk.cz'
-
-    f. **richCollections** (true|false) Vlastní stránka pro seznam sbírek (vyžaduje přidělení obrázků a popisů ke sbírkám).
-
-    g. **joinedDoctypes** (true|false) Pokud máte solr ve verzi 6 a vyšší, pak _true_, jinak _false_.
     
-    h. **lemmatization** (true|false) Kramerius podporuje lemmatizaci.
+    b. **subtitle** Podtitulek na hlavní stránce, např. 'Digitální knihovna Kramerius'
+
+    c. **code** Kód Krameria použitý v režimu více Krameriů, např. 'mzk'
+
+    d. **logo** Logo v navbaru, např. 'http://registr.digitalniknihovna.cz/libraries/mzk/logo'
+
+    e. **logoHome** Logo na hlavní stránce (pokud není použito, použije se **logo**)
+
+    f. **url** Url Krameria, např. 'https://kramerius.mzk.cz'
+
+    g. **richCollections** (true|false) Vlastní stránka pro seznam sbírek (vyžaduje přidělení obrázků a popisů ke sbírkám).
+
+    h. **joinedDoctypes** (true|false) Pokud máte solr ve verzi 6 a vyšší, pak _true_, jinak _false_.
     
-    i. **iiif** (true|false) Kramerius podporuje IIIF Image API.
+    i. **lemmatization** (true|false) Kramerius podporuje lemmatizaci.
+    
+    j. **iiif** (true|false) Kramerius podporuje IIIF Image API.
 
-    j. **customRightMessage** (true|false) Používat *rightMsg* hlášku z Krameria u neveřejného dokumentu.
+    k. **customRightMessage** (true|false) Používat *rightMsg* hlášku z Krameria u neveřejného dokumentu.
 
-    k. **doctypes** seznam typů dokumentu u hledání, např. ['monograph', 'periodical', 'map', 'sheetmusic']
+    l. **doctypes** seznam typů dokumentu u hledání, např. ['monograph', 'periodical', 'map', 'sheetmusic']
 
-    l. **filters** , seznam polí které lze procházet a filtrovat, např. ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
+    m. **filters** , seznam polí které lze procházet a filtrovat, např. ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
 
-    m. **dnntFilter**  (true|false) Filtr **Díla nedostupná na trhu** u Dostupnosti
+    n. **dnntFilter**  (true|false) Filtr **Díla nedostupná na trhu** u Dostupnosti
 
-    n. **originLink**  (true|false) Odkaz na **Původ titulu**
+    o. **originLink**  (true|false) Odkaz na **Původ titulu**
 
-    o. **hiddenLocks**  (true|false) Schování zámečků
+    p. **hiddenLocks**  (true|false) Schování zámečků
 
-    p. **mapSearch**  (true|false) Možnost použít hledání přes pozici na mapě
+    q. **mapSearch**  (true|false) Možnost použít hledání přes pozici na mapě
 
 ### Stránka s informacemi
 V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtině a angličtině:
@@ -104,7 +106,7 @@ V konfiguraci klienta se nastaví cesty k html souborům pro patičku na hlavní
 ```
 APP_GLOBAL.footer: {
     cs: '/assets/shared/footer.cs.html',
-    en: '/assets/shared/footer.en.html',
+    en: '/assets/shared/footer.en.html'
 }
 ```
 Patička na hlavní stráce není povinná. Pokud patičku nechcete, pak v konfiguraci **APP_GLOBAL.footer** nevyplňujte.
@@ -127,7 +129,7 @@ var APP_GLOBAL = {
     cs: '/assets/shared/about.cs.html',
     en: '/assets/shared/about.en.html'
   },
-  fawPage: {
+  faqPage: {
     cs: '/assets/shared/faq.cs.html',
     en: '/assets/shared/faq.en.html'
   },
@@ -147,6 +149,7 @@ var APP_GLOBAL = {
   krameriusList: [
     {
       title: 'Moravská zemská knihovna',
+      subtitle: 'Digitální knihovna Kramerius',
       code: 'mzk',
       logo: 'https://registr.digitalniknihovna.cz/libraries/mzk/logo',
       url: 'https://kramerius.mzk.cz',
