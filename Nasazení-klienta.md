@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.7.6/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.7.8/kramerius-web-client.zip)
 
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klienta.
 
@@ -22,7 +22,7 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 4. **APP_GLOBAL.enablePeriodicalIsssuesCalendarLayout** (true|false) Povolit/zakázat zobrazení přes kalendář u seznamu čísel
 5. **APP_GLOBAL.defaultPeriodicalVolumesLayout** (grid|years) Výchozí zobrazení u seznamu ročníků
 6. **APP_GLOBAL.defaultPeriodicalIssuesLayout** (grid|calendar) Výchozí zobrazení u seznamu čísel
-7. **APP_GLOBAL.dnnt** (true|false) DNNT
+7. **APP_GLOBAL.dnnt** Viz níž *Nastavení DNNT*
 8. **APP_GLOBAL.bigHomeLogo** (true|false) Velké logo na hlavní stránce
 9. **APP_GLOBAL.hideHomeTitle** (true|false) Pokud true, pak se skryje název na hlavní stránce (pouze v kombinaci s velkým logem a jedním Krameriem)
 10. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
@@ -110,6 +110,20 @@ APP_GLOBAL.footer: {
 }
 ```
 Patička na hlavní stráce není povinná. Pokud patičku nechcete, pak v konfiguraci **APP_GLOBAL.footer** nevyplňujte.
+
+### Nastavení DNNT
+Příklad konfigurace DNNT
+```
+APP_GLOBAL.dnnt: {
+    logoutUrl: 'https://dnnt.mzk.cz/Shibboleth.sso/Logout',
+    loginUrl: 'https://dnnt.mzk.cz/Shibboleth.sso/Login',
+    watermarkColor: 'rgba(0, 0, 0, 0.6)',
+    watermarkFontSize: 16,
+    watermarkRowCount: 3,
+    watermarkColCount: 4,
+    watermarkProbability: 50
+  }
+```
 
 ### Příklad konfigurace
 
