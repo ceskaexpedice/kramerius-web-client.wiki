@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v1.7.10/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.0.1/kramerius-web-client.zip)
 
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klienta.
 
@@ -31,15 +31,15 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 13. **APP_GLOBAL.footer** Viz níž *Patička na hlavní stránce*
 14. **APP_GLOBAL.advancedSearch** (true|false) Pokročilé vyhledávání *(EXPERIMENTÁLNÍ)*
 15. **APP_GLOBAL.newestAll** (true|false) Na hlavní stránce v záložce *Nejnovější* se zobrazí i neveřejné dokumenty
-16. **APP_GLOBAL.showMetadata** ('allways'|'never'|'public') Viditelnost tlačítka pro zobrazení metadata
-17. **APP_GLOBAL.showCitation** ('allways'|'never'|'public') Viditelnost tlačítka pro zobrazení citace
-18. **APP_GLOBAL.showSharing** ('allways'|'never'|'public') Viditelnost tlačítka pro zobrazení sdílení
-19. **APP_GLOBAL.showPdfGeneration** ('allways'|'never'|'public') Viditelnost tlačítka pro stažení PDF
-20. **APP_GLOBAL.showPrintPreparation** ('allways'|'never'|'public') Viditelnost tlačítka pro přípravu k tisku
-21. **APP_GLOBAL.showPageJpeg** ('allways'|'never'|'public') Viditelnost tlačítka pro zobrazení JPEG stránky
-22. **APP_GLOBAL.showPageOcr** ('allways'|'never'|'public') Viditelnost tlačítka pro zobrazení TXT stránky
-23. **APP_GLOBAL.showTextSelection** ('allways'|'never'|'public') Viditelnost tlačítka pro výběr textu na stránce
-24. **APP_GLOBAL.showImageCrop** ('allways'|'never'|'public') Viditelnost tlačítka pro výřez obrázku
+16. **APP_GLOBAL.showMetadata** ('always'|'never'|'public') Viditelnost tlačítka pro zobrazení metadata
+17. **APP_GLOBAL.showCitation** ('always'|'never'|'public') Viditelnost tlačítka pro zobrazení citace
+18. **APP_GLOBAL.showSharing** ('always'|'never'|'public') Viditelnost tlačítka pro zobrazení sdílení
+19. **APP_GLOBAL.showPdfGeneration** ('always'|'never'|'public') Viditelnost tlačítka pro stažení PDF
+20. **APP_GLOBAL.showPrintPreparation** ('always'|'never'|'public') Viditelnost tlačítka pro přípravu k tisku
+21. **APP_GLOBAL.showPageJpeg** ('always'|'never'|'public') Viditelnost tlačítka pro zobrazení JPEG stránky
+22. **APP_GLOBAL.showPageOcr** ('always'|'never'|'public') Viditelnost tlačítka pro zobrazení TXT stránky
+23. **APP_GLOBAL.showTextSelection** ('always'|'never'|'public') Viditelnost tlačítka pro výběr textu na stránce
+24. **APP_GLOBAL.showImageCrop** ('always'|'never'|'public') Viditelnost tlačítka pro výřez obrázku
 25. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
@@ -151,15 +151,15 @@ var APP_GLOBAL = {
     cs: '/assets/shared/footer.cs.html',
     en: '/assets/shared/footer.en.html'
   },
-  showMetadata: 'allways', // allways | never | public
-  showCitation: 'allways', // allways | never | public
-  showSharing: 'allways', // allways | never | public
-  showPdfGeneration: 'allways', // allways | never | public
-  showPrintPreparation: 'allways', // allways | never | public
-  showPageJpeg: 'allways', // allways | never | public
-  showPageOcr: 'allways', // allways | never | public
-  showTextSelection: 'allways', // allways | never | public
-  showImageCrop: 'allways', // allways | never | public
+  showMetadata: 'always', // always | never | public
+  showCitation: 'always', // always | never | public
+  showSharing: 'always', // always | never | public
+  showPdfGeneration: 'always', // always | never | public
+  showPrintPreparation: 'always', // always | never | public
+  showPageJpeg: 'always', // always | never | public
+  showPageOcr: 'always', // always | never | public
+  showTextSelection: 'always', // always | never | public
+  showImageCrop: 'always', // always | never | public
   krameriusList: [
     {
       title: 'Moravská zemská knihovna',
