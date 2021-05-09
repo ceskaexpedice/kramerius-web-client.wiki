@@ -92,7 +92,7 @@ Stránka s informacemi není povinná. Pokud v konfiguraci **APP_GLOBAL.aboutPag
 ### Stránka s FAQ
 V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtině a angličtině:
 ```
-APP_GLOBAL.aboutPage: {
+APP_GLOBAL.faqPage: {
     cs: '/assets/shared/faq.cs.html',
     en: '/assets/shared/faq.en.html'
 }
