@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.0.5/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.1.2/kramerius-web-client.zip)
 
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klienta.
 
@@ -22,25 +22,16 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 4. **APP_GLOBAL.enablePeriodicalIsssuesCalendarLayout** (true|false) Povolit/zakázat zobrazení přes kalendář u seznamu čísel
 5. **APP_GLOBAL.defaultPeriodicalVolumesLayout** (grid|years) Výchozí zobrazení u seznamu ročníků
 6. **APP_GLOBAL.defaultPeriodicalIssuesLayout** (grid|calendar) Výchozí zobrazení u seznamu čísel
-7. **APP_GLOBAL.dnnt** Viz níž *Nastavení DNNT*
+7. **APP_GLOBAL.auth** Viz níž [Konfigurace přihlášení](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-přihlášení)
 8. **APP_GLOBAL.bigHomeLogo** (true|false) Velké logo na hlavní stránce
 9. **APP_GLOBAL.hideHomeTitle** (true|false) Pokud true, pak se skryje název na hlavní stránce (pouze v kombinaci s velkým logem a jedním Krameriem)
 10. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
-11. **APP_GLOBAL.aboutPage** Viz níž *Stránka s informacemi*
-12. **APP_GLOBAL.faqPage** Viz níž *Stránka s FAQ*
-13. **APP_GLOBAL.footer** Viz níž *Patička na hlavní stránce*
-14. **APP_GLOBAL.advancedSearch** (true|false) Pokročilé vyhledávání *(EXPERIMENTÁLNÍ)*
-15. **APP_GLOBAL.newestAll** (true|false) Na hlavní stránce v záložce *Nejnovější* se zobrazí i neveřejné dokumenty
-16. **APP_GLOBAL.showMetadata** ('always'|'never'|'public') Viditelnost tlačítka pro zobrazení metadata
-17. **APP_GLOBAL.showCitation** ('always'|'never'|'public') Viditelnost tlačítka pro zobrazení citace
-18. **APP_GLOBAL.showSharing** ('always'|'never'|'public') Viditelnost tlačítka pro zobrazení sdílení
-19. **APP_GLOBAL.showPdfGeneration** ('always'|'never'|'public') Viditelnost tlačítka pro stažení PDF
-20. **APP_GLOBAL.showPrintPreparation** ('always'|'never'|'public') Viditelnost tlačítka pro přípravu k tisku
-21. **APP_GLOBAL.showPageJpeg** ('always'|'never'|'public') Viditelnost tlačítka pro zobrazení JPEG stránky
-22. **APP_GLOBAL.showPageOcr** ('always'|'never'|'public') Viditelnost tlačítka pro zobrazení TXT stránky
-23. **APP_GLOBAL.showTextSelection** ('always'|'never'|'public') Viditelnost tlačítka pro výběr textu na stránce
-24. **APP_GLOBAL.showImageCrop** ('always'|'never'|'public') Viditelnost tlačítka pro výřez obrázku
-25. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
+11. **APP_GLOBAL.aboutPage** Viz níž [Stránka s informacemi](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#str%C3%A1nka-s-faq)
+12. **APP_GLOBAL.faqPage** Viz níž [Stránka s FAQ](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#str%C3%A1nka-s-faq)
+13. **APP_GLOBAL.footer** Viz níž [Patička na hlavní stránce](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#pati%C4%8Dka-na-hlavn%C3%AD-str%C3%A1nce)
+14. **APP_GLOBAL.newestAll** (true|false) Na hlavní stránce v záložce *Nejnovější* se zobrazí i neveřejné dokumenty
+15. **APP_GLOBAL.actions** Viz níž [Akce v prohlížečce](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#akce-v-prohlížečce)
+16. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     a. **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
@@ -69,13 +60,14 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     m. **filters** , seznam polí které lze procházet a filtrovat, např. ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
 
-    n. **dnntFilter**  (true|false) Filtr **Díla nedostupná na trhu** u Dostupnosti
+    n. **originLink**  (true|false) Odkaz na **Původ titulu**
 
-    o. **originLink**  (true|false) Odkaz na **Původ titulu**
+    o. **hiddenLocks**  (true|false) Schování zámečků
 
-    p. **hiddenLocks**  (true|false) Schování zámečků
+    p. **mapSearch**  (true|false) Možnost použít hledání přes pozici na mapě
 
-    q. **mapSearch**  (true|false) Možnost použít hledání přes pozici na mapě
+    q. **licences**  Nastavení licencí, viz [Konfigurace licencí](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-licenc%C3%AD)
+
 
 ### Stránka s informacemi
 V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtině a angličtině:
@@ -111,75 +103,98 @@ APP_GLOBAL.footer: {
 ```
 Patička na hlavní stráce není povinná. Pokud patičku nechcete, pak v konfiguraci **APP_GLOBAL.footer** nevyplňujte.
 
-### Nastavení DNNT
-Příklad konfigurace DNNT
+
+### Akce v prohlížečce
+U každé akce je možné určit, jestli má být zobrazena vždy ('always'), nikdy ('never'), jen u veřejných dokumentů ('public')
+
+Při používání licencí je možné zobrazení akci dál upřesnit pro každou licenci zvlášť, viz [Konfigurace licencí](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-licenc%C3%AD)
+
+Příklad
 ```
-APP_GLOBAL.dnnt: {
-    logoutUrl: 'https://dnnt.mzk.cz/Shibboleth.sso/Logout',
-    loginUrl: 'https://dnnt.mzk.cz/Shibboleth.sso/Login',
-    watermarkColor: 'rgba(0, 0, 0, 0.6)',
-    watermarkFontSize: 16,
-    watermarkRowCount: 3,
-    watermarkColCount: 4,
-    watermarkProbability: 50
-  }
+actions: {
+  pdf: 'public',
+  print: 'public',
+  jpeg: 'public',
+  text: 'public',
+  citation: 'always',
+  metadata: 'always',
+  share: 'always',
+  selection: 'public',
+  crop: 'public'
+}
 ```
+Jednotlivé akce
+* pdf - tlačítko pro stažení PDF
+* print - tlačítko pro přípravu k tisku
+* jpeg - tlačítko pro zobrazení JPEG stránky
+* text - tlačítko pro zobrazení TXT stránky
+* citation - tlačítko pro zobrazení citace
+* metadata - tlačítko pro zobrazení metadata
+* share - tlačítko pro zobrazení sdílení
+* selection - tlačítko pro výběr textu na stránce
+* crop - tlačítko pro výřez obrázku
+
+### Konfigurace přihlášení
+Příklad
+```
+auth: {
+  logoutUrl: 'https://dnnt.mzk.cz/Shibboleth.sso/Logout',
+  loginUrl: 'https://dnnt.mzk.cz/podminky-zpristupneni'
+}
+```
+Použití společně s licencemi, viz [Konfigurace licencí](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-licenc%C3%AD)
+
 
 ### Příklad konfigurace
 
 ```
 var APP_GLOBAL = {
-  share_url: "http://mzk.kramerius.rychtar.cloud/uuid/${UUID}",
-  ga: 'UA-65303593-14',
-  enablePeriodicalVolumesYearsLayout: true, 
+  share_url: "https://kramerius.mzk.cz/uuid/${UUID}",
+  ga: "ABC",
+  enablePeriodicalVolumesYearsLayout: true,
   enablePeriodicalIsssuesCalendarLayout: true,
   defaultPeriodicalVolumesLayout: "years",
   defaultPeriodicalIssuesLayout: "calendar",
   publicFilterDefault: false,
-  dnnt: false,
-  bigHomeLogo: false,
+  bigHomeLogo: true,
   hideHomeTitle: false,
+  newestAll: true,
   aboutPage: {
     cs: '/assets/shared/about.cs.html',
-    en: '/assets/shared/about.en.html'
-  },
-  faqPage: {
-    cs: '/assets/shared/faq.cs.html',
-    en: '/assets/shared/faq.en.html'
+    en: '/assets/shared/about.en.html',
   },
   footer: {
     cs: '/assets/shared/footer.cs.html',
-    en: '/assets/shared/footer.en.html'
+    en: '/assets/shared/footer.cs.html',
   },
-  showMetadata: 'always', // always | never | public
-  showCitation: 'always', // always | never | public
-  showSharing: 'always', // always | never | public
-  showPdfGeneration: 'always', // always | never | public
-  showPrintPreparation: 'always', // always | never | public
-  showPageJpeg: 'always', // always | never | public
-  showPageOcr: 'always', // always | never | public
-  showTextSelection: 'always', // always | never | public
-  showImageCrop: 'always', // always | never | public
+  actions: {
+    pdf: 'public',
+    print: 'public',
+    jpeg: 'public',
+    text: 'public',
+    citation: 'always',
+    metadata: 'always',
+    share: 'always',
+    selection: 'public',
+    crop: 'public'
+  },
   krameriusList: [
     {
       title: 'Moravská zemská knihovna',
-      subtitle: 'Digitální knihovna Kramerius',
-      code: 'mzk',
-      logo: 'https://registr.digitalniknihovna.cz/libraries/mzk/logo',
+      code: "mzk",
+      logo: 'https://kramerius.mzk.cz/assets/shared/logo.png',
       url: 'https://kramerius.mzk.cz',
+      iiif: true,
       richCollections: true,
       joinedDoctypes: true,
-      lemmatization: false,
-      iiif: true,
+      mapSearch: true,
       customRightMessage: true,
-      doctypes: ['monograph', 'periodical', 'map', 'graphic', 'archive', 'manuscript', 'soundrecording', 'sheetmusic'],
-      filters: ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
+      doctypes: ['periodical', 'monograph', 'map', 'graphic', 'archive', 'manuscript', 'soundrecording', 'sheetmusic'],
+      filters: ['accessibility', 'licences', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
     }
   ]
 }
-
 ```
-
 
 ## Konfigurace web serveru
 Je potřeba přesměrovat všechny requesty na neexistující stránky na stránku /index.html (aplikace se ve skutečnosti skládá pouze z této jediné stránky).
