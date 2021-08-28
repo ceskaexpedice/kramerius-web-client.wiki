@@ -1,4 +1,4 @@
-V rámci vývoje Krameria byly sjednoceny vyhledávací operátory tak, aby Kramerius a Knihovny.cz 
+V rámci vývoje Krameria byly sjednoceny vyhledávací operátory tak, aby Kramerius a Knihovny.cz používaly shodnou syntaxi
  
 * Karel Hynek Mácha 
 * při vyhledávání víceslovného výrazu je v pořadí upřednostněna přesná shoda výrazu se jmény autorů (ve tvaru jméno příjmení) a hlavními názvy publikací
