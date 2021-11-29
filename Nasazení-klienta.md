@@ -64,7 +64,7 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     o. **hiddenLocks**  (true|false) Schování zámečků
 
-    p. **mapSearch**  (true|false) viz níž [Hledání přes pozici na podkladové mapě](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta/_edit#hled%C3%A1n%C3%AD-p%C5%99es-pozici-na-podkladov%C3%A9-map%C4%9B)
+    p. **mapSearch**  (true|false) viz níž [Hledání přes pozici na podkladové mapě](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#hled%C3%A1n%C3%AD-p%C5%99es-pozici-na-podkladov%C3%A9-map%C4%9B)
 
     q. **licences**  Nastavení licencí, viz [Konfigurace licencí](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-licenc%C3%AD)
 
