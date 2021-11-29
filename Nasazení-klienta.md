@@ -64,10 +64,17 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     o. **hiddenLocks**  (true|false) Schování zámečků
 
-    p. **mapSearch**  (true|false) Možnost použít hledání přes pozici na mapě
+    p. **mapSearch**  (true|false) viz níž [Hledání přes pozici na podkladové mapě](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta/_edit#hled%C3%A1n%C3%AD-p%C5%99es-pozici-na-podkladov%C3%A9-map%C4%9B)
 
     q. **licences**  Nastavení licencí, viz [Konfigurace licencí](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-licenc%C3%AD)
 
+
+### Hledání přes pozici na podkladové mapě 
+Georeferencované objekty je možné vyhledat přes průnik souřadnic na výřezu zobrazené podkladové mapy.
+Pro aktivaci této funkce je potřeba
+* nastavit `APP_GLOBAL.krameriusList.mapSearch: true`
+* mít v Krameriovi nějaké georeferencované objekty
+* požádat Moravskou zemskou knihovnu o povolení vaši domény (kde běží klient) k využívání Google Maps API, které je použito pro zobrazení podkladové mapy.
 
 ### Stránka s informacemi
 V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtině a angličtině:
