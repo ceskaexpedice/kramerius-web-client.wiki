@@ -107,6 +107,20 @@ auth: {
 }
 ```
 
+`auth.loginUrl` je možné parametrizovat přes placeholder `${LANG}`, který se nahradí kódem právě používaného jazyka.
+Např.
+```
+loginUrl: 'https://dnnt.mzk.cz/podminky-zpristupneni-${LANG}'
+// https://dnnt.mzk.cz/podminky-zpristupneni-en
+// https://dnnt.mzk.cz/podminky-zpristupneni-cs
+```
+Nebo
+```
+loginUrl: 'https://dnnt.mzk.cz/podminky-zpristupneni/${LANG}.html'
+// https://dnnt.mzk.cz/podminky-zpristupneni/en.html
+// https://dnnt.mzk.cz/podminky-zpristupneni/cs.html
+```
+
 Konfigurace licencí je pro Každého Krameria zvlášť v `APP_GLOBAL.krameriusList`
 Pro každou požadovanou licenci se v `licences` nastaví přes klíč s identifikátorem licence různé parametry licence, např.
 
