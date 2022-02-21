@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.1.2/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.3.2/kramerius-web-client.zip)
 
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klienta.
 
@@ -31,7 +31,9 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 13. **APP_GLOBAL.footer** Viz níž [Patička na hlavní stránce](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#pati%C4%8Dka-na-hlavn%C3%AD-str%C3%A1nce)
 14. **APP_GLOBAL.newestAll** (true|false) Na hlavní stránce v záložce *Nejnovější* se zobrazí i neveřejné dokumenty
 15. **APP_GLOBAL.actions** Viz níž [Akce v prohlížečce](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#akce-v-prohlížečce)
-16. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
+16. **APP_GLOBAL.defaultLanguage** výchozí jazyk, např. 'cs'
+17. **APP_GLOBAL.languages** seznamu dostupných jazyků, např. ['cs', 'en', 'de', 'sk']
+18. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     a. **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
@@ -185,6 +187,8 @@ var APP_GLOBAL = {
     selection: 'public',
     crop: 'public'
   },
+  defaultLanguage: 'cs',
+  languages: ['cs', 'en', 'de', 'sk'],
   krameriusList: [
     {
       title: 'Moravská zemská knihovna',
