@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.3.2/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.3.3/kramerius-web-client.zip)
 
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klienta.
 
@@ -116,6 +116,8 @@ Patička na hlavní stráce není povinná. Pokud patičku nechcete, pak v konfi
 ### Akce v prohlížečce
 U každé akce je možné určit, jestli má být zobrazena vždy ('always'), nikdy ('never'), jen u veřejných dokumentů ('public')
 
+U akcí Příprava k tisku, Stáhnout PDF, JPEG stránky, Textový přepis stránky, Vybrat text a Výřez obrázku je dostupná ještě možnost jen dostupné (available) - stránky které jsou z jakéhokiliv důvodu zpřístupněny.
+
 Při používání licencí je možné zobrazení akci dál upřesnit pro každou licenci zvlášť, viz [Konfigurace licencí](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-licenc%C3%AD)
 
 Příklad
@@ -123,8 +125,8 @@ Příklad
 actions: {
   pdf: 'public',
   print: 'public',
-  jpeg: 'public',
-  text: 'public',
+  jpeg: 'available',
+  text: 'available',
   citation: 'always',
   metadata: 'always',
   share: 'always',
@@ -179,8 +181,8 @@ var APP_GLOBAL = {
   actions: {
     pdf: 'public',
     print: 'public',
-    jpeg: 'public',
-    text: 'public',
+    jpeg: 'available',
+    text: 'available',
     citation: 'always',
     metadata: 'always',
     share: 'always',
