@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.3.3/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.3.4/kramerius-web-client.zip)
 
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klienta.
 
@@ -18,23 +18,25 @@ V souboru u `/assets/shared/globals.js` nastavte proměnné
 1. **APP_GLOBAL.share_url** Šablona pro persistentní odkazy, např. http://mzk.kramerius.rychtar.cloud/uuid/${UUID}, není-li vyplněno, použije se DOMENA_KLIENTA/uuid/${UUID}. Pokud nemáte klienta v rootu, pak použijte DOMENA_KLIENTA/CESTA_KE_KLIENTOVI/uuid/${UUID}.
 Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rychtar.cloud/${KRAMERIUS}/uuid/${UUID}
 2. **APP_GLOBAL.ga** Google Analytics Tracking Id, např. 'UA-65303593-14'
-3. **APP_GLOBAL.enablePeriodicalVolumesYearsLayout** (true|false) Povolit/zakázat zobrazení přes roky u seznamu ročníků
-4. **APP_GLOBAL.enablePeriodicalIsssuesCalendarLayout** (true|false) Povolit/zakázat zobrazení přes kalendář u seznamu čísel
-5. **APP_GLOBAL.defaultPeriodicalVolumesLayout** (grid|years) Výchozí zobrazení u seznamu ročníků
-6. **APP_GLOBAL.defaultPeriodicalIssuesLayout** (grid|calendar) Výchozí zobrazení u seznamu čísel
-7. **APP_GLOBAL.auth** Viz níž [Konfigurace přihlášení](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-přihlášení)
-8. **APP_GLOBAL.bigHomeLogo** (true|false) Velké logo na hlavní stránce
-9. **APP_GLOBAL.hideHomeTitle** (true|false) Pokud true, pak se skryje název na hlavní stránce (pouze v kombinaci s velkým logem a jedním Krameriem)
-10. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
-11. **APP_GLOBAL.aboutPage** Viz níž [Stránka s informacemi](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#str%C3%A1nka-s-faq)
-12. **APP_GLOBAL.faqPage** Viz níž [Stránka s FAQ](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#str%C3%A1nka-s-faq)
-13. **APP_GLOBAL.footer** Viz níž [Patička na hlavní stránce](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#pati%C4%8Dka-na-hlavn%C3%AD-str%C3%A1nce)
-14. **APP_GLOBAL.newestAll** (true|false) Na hlavní stránce v záložce *Nejnovější* se zobrazí i neveřejné dokumenty
-15. **APP_GLOBAL.actions** Viz níž [Akce v prohlížečce](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#akce-v-prohlížečce)
-16. **APP_GLOBAL.defaultLanguage** výchozí jazyk, např. 'cs'
-17. **APP_GLOBAL.languages** seznamu dostupných jazyků, např. ['cs', 'en', 'de', 'sk']
-18. **APP_GLOBAL.googleMapsApiKey** Google Maps API Key, viz níž [Hledání přes pozici na podkladové mapě](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#hled%C3%A1n%C3%AD-p%C5%99es-pozici-na-podkladov%C3%A9-map%C4%9B)
-19. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
+3. **APP_GLOBAL.ga** Sekundární Google Analytics Tracking Id, např. 'UA-65303593-14', viz níž [Cookie lišta](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta/_edit#cookie-li%C5%A1ta)
+4. **APP_GLOBAL.enablePeriodicalVolumesYearsLayout** (true|false) Povolit/zakázat zobrazení přes roky u seznamu ročníků
+5. **APP_GLOBAL.enablePeriodicalIsssuesCalendarLayout** (true|false) Povolit/zakázat zobrazení přes kalendář u seznamu čísel
+6. **APP_GLOBAL.defaultPeriodicalVolumesLayout** (grid|years) Výchozí zobrazení u seznamu ročníků
+7. **APP_GLOBAL.defaultPeriodicalIssuesLayout** (grid|calendar) Výchozí zobrazení u seznamu čísel
+8. **APP_GLOBAL.auth** Viz níž [Konfigurace přihlášení](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-přihlášení)
+9. **APP_GLOBAL.bigHomeLogo** (true|false) Velké logo na hlavní stránce
+10. **APP_GLOBAL.hideHomeTitle** (true|false) Pokud true, pak se skryje název na hlavní stránce (pouze v kombinaci s velkým logem a jedním Krameriem)
+11. **APP_GLOBAL.publicFilterDefault** (true|false) Výchozí stav zaškrtávátka *Pouze veřejné*
+12. **APP_GLOBAL.aboutPage** Viz níž [Stránka s informacemi](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#str%C3%A1nka-s-faq)
+13. **APP_GLOBAL.faqPage** Viz níž [Stránka s FAQ](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#str%C3%A1nka-s-faq)
+14. **APP_GLOBAL.footer** Viz níž [Patička na hlavní stránce](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#pati%C4%8Dka-na-hlavn%C3%AD-str%C3%A1nce)
+15. **APP_GLOBAL.newestAll** (true|false) Na hlavní stránce v záložce *Nejnovější* se zobrazí i neveřejné dokumenty
+16. **APP_GLOBAL.actions** Viz níž [Akce v prohlížečce](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#akce-v-prohlížečce)
+17. **APP_GLOBAL.defaultLanguage** výchozí jazyk, např. 'cs'
+18. **APP_GLOBAL.languages** seznamu dostupných jazyků, např. ['cs', 'en', 'de', 'sk']
+19. **APP_GLOBAL.googleMapsApiKey** Google Maps API Key, viz níž [Hledání přes pozici na podkladové mapě](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#hled%C3%A1n%C3%AD-p%C5%99es-pozici-na-podkladov%C3%A9-map%C4%9B)
+20. **APP_GLOBAL.cookiebar** (true|false) Povolit/zakázat Cookie lištu, viz níž [Cookie lišta](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta/_edit#cookie-li%C5%A1ta)
+21. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     a. **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
@@ -71,6 +73,15 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     q. **licences**  Nastavení licencí, viz [Konfigurace licencí](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-licenc%C3%AD)
 
+
+### Cookie lišta
+Pro aktivaci Cookie lišty je potřeba nastavit `APP_GLOBAL.cookiebar: true`
+
+Potom se bude používat Google Analytics pouze až potom, co uživatel dá souhlas s používání všech cookies nebo jen analytických cookies.
+
+Podobně se bude používat lokální uložiště pro uživatelské preference (jazyk, naposledy navštívené, typ zobrazení výtisků/ročníků periodika a další) až potom, co uživatel dá souhlas s používání všech cookies nebo jen preferenčních cookies.
+
+Do `APP_GLOBAL.gaCookieless` je možné nastavit sekundární Google Analytics tracker, který nepoužívá cookies a na který se budou posílat data pokud je aktivovaná Cookie lišta, ale uživatel buď odmítnul používání analytických cookies nebo ještě žádné rozhodnutí u Cookie lišty neudělal.
 
 ### Hledání přes pozici na podkladové mapě 
 Georeferencované objekty je možné vyhledat přes průnik souřadnic na výřezu zobrazené podkladové mapy.
