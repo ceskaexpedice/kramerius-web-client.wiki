@@ -75,9 +75,12 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 ### Hledání přes pozici na podkladové mapě 
 Georeferencované objekty je možné vyhledat přes průnik souřadnic na výřezu zobrazené podkladové mapy.
 Pro aktivaci této funkce je potřeba
+* mít v Krameriovi nějaké georeferencované objekty
 * nastavit `APP_GLOBAL.krameriusList.mapSearch: true`
 * nastavit `APP_GLOBAL.googleMapsApiKey: '_KEY_'`, kde `_KEY_` je platný Google Maps API Key ([návod jak ho získat](https://help.wedos.cz/navody/poradna/jak-ziskat-google-api-klic-pro-google-maps/))
-* mít v Krameriovi nějaké georeferencované objekty
+
+Pokud nemůžete/nechcete používat vlastní Google Maps API Key, tak můžete požádat Moravskou zemskou knihovnu o poskytnutí jejího klíče - pro tento klíč je pak potřeba povolit vaši doménu.
+
 
 ### Stránka s informacemi
 V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtině a angličtině:
