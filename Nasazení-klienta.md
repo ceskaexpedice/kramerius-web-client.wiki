@@ -33,7 +33,8 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 15. **APP_GLOBAL.actions** Viz níž [Akce v prohlížečce](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#akce-v-prohlížečce)
 16. **APP_GLOBAL.defaultLanguage** výchozí jazyk, např. 'cs'
 17. **APP_GLOBAL.languages** seznamu dostupných jazyků, např. ['cs', 'en', 'de', 'sk']
-18. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
+18. **APP_GLOBAL.googleMapsApiKey** Google Maps API Key, viz níž [Hledání přes pozici na podkladové mapě](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#hled%C3%A1n%C3%AD-p%C5%99es-pozici-na-podkladov%C3%A9-map%C4%9B)
+19. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     a. **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
@@ -75,8 +76,8 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 Georeferencované objekty je možné vyhledat přes průnik souřadnic na výřezu zobrazené podkladové mapy.
 Pro aktivaci této funkce je potřeba
 * nastavit `APP_GLOBAL.krameriusList.mapSearch: true`
+* nastavit `APP_GLOBAL.googleMapsApiKey: '_KEY_'`, kde `_KEY_` je platný Google Maps API Key ([návod jak ho získat](https://help.wedos.cz/navody/poradna/jak-ziskat-google-api-klic-pro-google-maps/))
 * mít v Krameriovi nějaké georeferencované objekty
-* požádat Moravskou zemskou knihovnu o povolení vaši domény (kde běží klient) k využívání Google Maps API, které je použito pro zobrazení podkladové mapy.
 
 ### Stránka s informacemi
 V konfiguraci klienta se nastaví cesty k html souborům s informacemi v češtině a angličtině:
