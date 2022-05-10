@@ -31,10 +31,6 @@ var APP_GLOBAL = {
     selection: 'public',
     crop: 'public'
   },
-  auth: {
-    logoutUrl: 'https://dnnt.mzk.cz/Shibboleth.sso/Logout',
-    loginUrl: 'https://dnnt.mzk.cz/podminky-zpristupneni'
-  },
   krameriusList: [
     {
       title: 'Moravská zemská knihovna',
@@ -50,6 +46,10 @@ var APP_GLOBAL = {
       doctypes: ['monograph', 'periodical', 'map', 'graphic', 'archive', 'manuscript', 'oldprintomnibusvolume'],
       filters: ['accessibility', 'licences', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages'],
       hiddenLocks: false,
+      auth: {
+        logoutUrl: 'https://dnnt.mzk.cz/Shibboleth.sso/Logout',
+        loginUrl: 'https://dnnt.mzk.cz/podminky-zpristupneni'
+      },
       licences: {
         dnnto: {
           label: {
@@ -99,7 +99,8 @@ var APP_GLOBAL = {
 ```
 
 
-Nastavení url pro přihlášení a odhlášení je na úrovni `APP_GLOBAL`
+Nastavení url pro přihlášení a odhlášení je pro Každého Krameria zvlášť v `APP_GLOBAL.krameriusList`
+
 ```
 auth: {
   logoutUrl: 'https://dnnt.mzk.cz/Shibboleth.sso/Logout',
