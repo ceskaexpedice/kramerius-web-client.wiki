@@ -164,6 +164,27 @@ Jednotlivé parametry
 * actions - zobrazení tlačítek pro akce, pokud jsou uvedeny, tak přebijí ty globálně nastavené `APP_GLOBAL.actions` 
 * watermark - nastavení watermarku na obrázku
 
+nastavení watermarku na obrázku
+
+```
+watermark: {
+  defaultText: 'DNNT',
+  color: 'rgba(0, 0, 0, 0.3)',
+  fontSize: 16,
+  rowCount: 3,
+  colCount: 5,
+  probability: 75
+}
+```
+* defaultText - Výchozí text, který se použije, pokud není dostupný jmenný identifikátor uživatele.
+* color - Barva textu
+* fontSize - Velikost fontu
+* rowCount - Počet výskytů v řádku
+* colCount - Počet výskytů v sloupci
+* probability - Pravděpodobnost se kterou se watermark zobrazí - aplikuje se na každý zvlášť (v matici rowCount  * colCount). Rozsah 0 - 100, kde 0 = watermark se nezobrazí, 50 = watermark se zobrazí s 50% pravděpodobností, 100 = watermark se zobrazí.
+
+Takže příklad konfigurace výše říká, že watermark se zobrazí černou poloprůhlednou barvou fontem o velikosti 16px. Maximálně se zobrazí 15 watermarků (3*5) v mřížce 3 (řádek) * 5 (sloupec). Každý z těch 15 watermarků se zobrazí se 75% pravděpodobností. Text watermarku bude jméno/id uživatele a pokud chybí, pak bude text DNNT.
+
 
 Taky hlášky k neveřejného dokumentu můžu nastavit stejným způsobem jako licence přes klíč `_private`
 ```
