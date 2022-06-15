@@ -1,6 +1,6 @@
-`?` jako zástupný znak libovolného právě jednoho znaku, např. `P?n prstenů` https://www.digitalniknihovna.cz/mzk/search?q=P%3Fn%20prsten%C5%AF
+`?` - zástupný znak libovolného právě jednoho znaku, např. `P?n prstenů` https://www.digitalniknihovna.cz/mzk/search?q=P%3Fn%20prsten%C5%AF
 
-`*` jako zástupný znak libovolného počtu libovolných znaků, např. `H*y Potter` https://www.digitalniknihovna.cz/mzk/search?q=H*y%20Potter
+`*` - zástupný znak libovolného počtu libovolných znaků, např. `H*y Potter` https://www.digitalniknihovna.cz/mzk/search?q=H*y%20Potter
 
 `AND` - logický operátor pro oba výrazy `Harry AND komnata` https://www.digitalniknihovna.cz/mzk/search?q=Harry%20AND%20komnata
 
