@@ -74,6 +74,8 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     r. **auth** Viz níž [Konfigurace přihlášení](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-přihlášení)
 
+    s. **version** (5|7) verze Krameria, výchozí hodnota 5, v případě Krameira 7, zadejte 7
+
 ### Cookie lišta
 Pro aktivaci Cookie lišty je potřeba nastavit `APP_GLOBAL.cookiebar: true`
 
