@@ -60,6 +60,10 @@ var APP_GLOBAL = {
             cs: '/assets/shared/licences/dnnto.cs.html',
             en: '/assets/shared/licences/dnnto.en.html'
           },
+          image: '/assets/img/license_dnnto.png',
+          web: 'https://dnnt.cz',
+          iconOn: 'visibility',
+          iconOff: 'visibility_off',
           bar: true,
           actions: {
             pdf: true,
@@ -135,6 +139,10 @@ dnnto: {
     cs: '/assets/shared/licences/dnnto.cs.html',
     en: '/assets/shared/licences/dnnto.en.html'
   },
+  image: '/assets/img/license_dnnto.png',
+  web: 'https://dnnt.cz',
+  iconOn: 'visibility',
+  iconOff: 'visibility_off',
   bar: true,
   actions: {
     pdf: true,
@@ -161,6 +169,10 @@ Jednotlivé parametry
 * label - název licence v češtině a angličtině
 * message - odkaz na html hlášk licence v češtině a angličtině
 * bar - zobrazení lišty v prohlížečce
+* image - obrázek uplatněné licence v podrobnostech
+* web - odkaz při prokliku z obrázků uplatněné licence v podrobnostech
+* iconOn - ikona nedostupné licence (vybrat zde https://fonts.google.com/icons)
+* iconOff - ikona dostupné licence (vybrat zde https://fonts.google.com/icons)
 * actions - zobrazení tlačítek pro akce, pokud jsou uvedeny, tak přebijí ty globálně nastavené `APP_GLOBAL.actions` 
 * watermark - nastavení watermarku na obrázku
 
