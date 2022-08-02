@@ -18,7 +18,7 @@ V souboru u `/assets/shared/globals.js` nastavte proměnné
 1. **APP_GLOBAL.share_url** Šablona pro persistentní odkazy, např. http://mzk.kramerius.rychtar.cloud/uuid/${UUID}, není-li vyplněno, použije se DOMENA_KLIENTA/uuid/${UUID}. Pokud nemáte klienta v rootu, pak použijte DOMENA_KLIENTA/CESTA_KE_KLIENTOVI/uuid/${UUID}.
 Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rychtar.cloud/${KRAMERIUS}/uuid/${UUID}
 2. **APP_GLOBAL.ga** Google Analytics Tracking Id, např. 'UA-65303593-14'
-3. **APP_GLOBAL.ga** Sekundární Google Analytics Tracking Id, např. 'UA-65303593-14', viz níž [Cookie lišta](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta/_edit#cookie-li%C5%A1ta)
+3. **APP_GLOBAL.gaCookieless** Sekundární Google Analytics Tracking Id, např. 'UA-65303593-14', viz níž [Cookie lišta](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta/_edit#cookie-li%C5%A1ta)
 4. **APP_GLOBAL.enablePeriodicalVolumesYearsLayout** (true|false) Povolit/zakázat zobrazení přes roky u seznamu ročníků
 5. **APP_GLOBAL.enablePeriodicalIsssuesCalendarLayout** (true|false) Povolit/zakázat zobrazení přes kalendář u seznamu čísel
 6. **APP_GLOBAL.defaultPeriodicalVolumesLayout** (grid|years) Výchozí zobrazení u seznamu ročníků
