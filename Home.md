@@ -1,5 +1,5 @@
-Nový webový klient systému Kramerius je určen pro verze 5+. 
-Aktuální nasazení na digitalniknihovna.cz
+Nový webový klient systému Kramerius je určen pro verzi 7 a kompatibilní s verzemi 5+. 
+Aktuální verze je nasazena na digitalniknihovna.cz
 
 
 
