@@ -176,8 +176,8 @@ Jednotlivé parametry
 * actions - zobrazení tlačítek pro akce, pokud jsou uvedeny, tak přebijí ty globálně nastavené `APP_GLOBAL.actions` 
 * watermark - nastavení watermarku na obrázku
 
-nastavení watermarku na obrázku
-
+nastavení watermarku na obrázku - možnosti
+1) text s identifikátorem přihlášeného uživatele
 ```
 watermark: {
   defaultText: 'DNNT',
@@ -197,6 +197,37 @@ watermark: {
 
 Takže příklad konfigurace výše říká, že watermark se zobrazí černou poloprůhlednou barvou fontem o velikosti 16px. Maximálně se zobrazí 15 watermarků (3*5) v mřížce 3 (řádek) * 5 (sloupec). Každý z těch 15 watermarků se zobrazí se 75% pravděpodobností. Text watermarku bude jméno/id uživatele a pokud chybí, pak bude text DNNT.
 
+2) statický text
+```
+watermark: {
+  staticText: 'DNNT',
+  color: 'rgba(0, 0, 0, 0.3)',
+  fontSize: 16,
+  rowCount: 3,
+  colCount: 5,
+  probability: 75
+}
+```
+* staticText - Text watermaku
+* zbylé parametry jako v předchozím případě
+
+3) obrázek
+```
+watermark: {
+  type: 'image',
+  opacity: 0.3,
+  scale: 0.2,
+  logo: 'assets/shared/img/logo_nkp.png',
+  rowCount: 4,
+  colCount: 4,
+  probability: 100
+}
+```
+* type - type: 'image' zapne vykreslování obrázku jako watermarku
+* opacity - průhlednost obrázku [0, 1]
+* scale - zvětšení/zmenšení obrázku vůči originálu 
+* logo - zdroj obrázku - měl by být součásti shared a mělo by se odkazovat relativně
+* zbylé parametry jako v prvním případě
 
 Taky hlášky k neveřejného dokumentu můžu nastavit stejným způsobem jako licence přes klíč `_private`
 ```
