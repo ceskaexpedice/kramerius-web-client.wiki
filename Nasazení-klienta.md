@@ -63,7 +63,7 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     l. **doctypes** seznam typů dokumentu u hledání, např. ['monograph', 'periodical', 'map', 'sheetmusic']
 
-    m. **filters** , seznam polí které lze procházet a filtrovat, např. ['accessibility', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
+    m. **filters** , seznam polí které lze procházet a filtrovat, např. ['access', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
 
     n. **originLink**  (true|false) Odkaz na **Původ titulu**
 
@@ -130,6 +130,11 @@ APP_GLOBAL.footer: {
 ```
 Patička na hlavní stráce není povinná. Pokud patičku nechcete, pak v konfiguraci **APP_GLOBAL.footer** nevyplňujte.
 
+
+### Zobrazení dostupnosti
+Dostupnost se bude zobrazovat podle nastavení v poli `krameriusList.filters`
+- pokud pole obsahuje filtr 'accessibility', pak se použije původní způsob dostupnosti - Veřejné a Neveřejné podle policy
+- pokud pole obsahuje filtr 'access', pak se použije nový způsob dostupnosti - Veřejné, Po přihlášení a V knihovně podle kombinace policy a licencí
 
 ### Akce v prohlížečce
 U každé akce je možné určit, jestli má být zobrazena vždy ('always'), nikdy ('never'), jen u veřejných dokumentů ('public')
@@ -221,7 +226,7 @@ var APP_GLOBAL = {
       mapSearch: true,
       customRightMessage: true,
       doctypes: ['periodical', 'monograph', 'map', 'graphic', 'archive', 'manuscript', 'soundrecording', 'sheetmusic'],
-      filters: ['accessibility', 'licences', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
+      filters: ['access', 'licences', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
     }
   ]
 }
