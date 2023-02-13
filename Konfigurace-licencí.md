@@ -44,7 +44,7 @@ var APP_GLOBAL = {
       mapSearch: true,
       customRightMessage: true,
       doctypes: ['monograph', 'periodical', 'map', 'graphic', 'archive', 'manuscript', 'oldprintomnibusvolume'],
-      filters: ['accessibility', 'licences', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages'],
+      filters: ['access', 'licences', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages'],
       hiddenLocks: false,
       auth: {
         logoutUrl: 'https://dnnt.mzk.cz/Shibboleth.sso/Logout',
