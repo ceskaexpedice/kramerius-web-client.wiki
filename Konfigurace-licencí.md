@@ -51,6 +51,7 @@ var APP_GLOBAL = {
         loginUrl: 'https://dnnt.mzk.cz/podminky-zpristupneni'
       },
       licences: {
+        access: 'login',
         dnnto: {
           label: {
             cs: 'Díla nedostupná na trhu',
@@ -62,8 +63,6 @@ var APP_GLOBAL = {
           },
           image: '/assets/img/license_dnnto.png',
           web: 'https://dnnt.cz',
-          iconOn: 'visibility',
-          iconOff: 'visibility_off',
           bar: true,
           actions: {
             pdf: true,
@@ -86,6 +85,7 @@ var APP_GLOBAL = {
           }
         },
         _private: {
+          access: 'terminal',
           label: {
             cs: 'Dokument není veřejně dostupný',
             en: 'The document is not publicly accessible'
@@ -131,6 +131,7 @@ Pro každou požadovanou licenci se v `licences` nastaví přes klíč s identif
 
 ```
 dnnto: {
+  access: 'login',
   label: {
     cs: 'Díla nedostupná na trhu',
     en: 'Out of Commerce Works'
@@ -141,8 +142,6 @@ dnnto: {
   },
   image: '/assets/img/license_dnnto.png',
   web: 'https://dnnt.cz',
-  iconOn: 'visibility',
-  iconOff: 'visibility_off',
   bar: true,
   actions: {
     pdf: true,
@@ -166,13 +165,12 @@ dnnto: {
 }
 ```
 Jednotlivé parametry
+* access - typ licence, jedna z 'open', 'login', 'terminal' (Veřejné, Po přihlášení, V knihovně)
 * label - název licence v češtině a angličtině
 * message - odkaz na html hlášk licence v češtině a angličtině
 * bar - zobrazení lišty v prohlížečce
 * image - obrázek uplatněné licence v podrobnostech
 * web - odkaz při prokliku z obrázků uplatněné licence v podrobnostech
-* iconOn - ikona nedostupné licence (vybrat zde https://fonts.google.com/icons)
-* iconOff - ikona dostupné licence (vybrat zde https://fonts.google.com/icons)
 * actions - zobrazení tlačítek pro akce, pokud jsou uvedeny, tak přebijí ty globálně nastavené `APP_GLOBAL.actions` 
 * watermark - nastavení watermarku na obrázku
 
@@ -232,6 +230,7 @@ watermark: {
 Taky hlášky k neveřejného dokumentu můžu nastavit stejným způsobem jako licence přes klíč `_private`
 ```
 _private: {
+  access: 'terminal',
   label: {
     cs: 'Dokument není veřejně dostupný',
     en: 'The document is not publicly accessible'
