@@ -76,8 +76,11 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
     r. **auth** Viz níž [Konfigurace přihlášení](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-přihlášení-k5)
 
     s. **version** (5|7) verze Krameria, výchozí hodnota 5, v případě Krameira 7, zadejte 7
+
     t. *** keycloak *** [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
+
     u. *** termsPage *** Stránka s podmínkami použití před keycloak loginen, viz [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
+
     v. *** adminClientUrl *** url admin klienta
 
 ### Cookie lišta
