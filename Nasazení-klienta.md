@@ -79,7 +79,7 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     t. **keycloak** [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
 
-    u. **termsPage** Stránka s podmínkami použití před keycloak loginen, viz [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
+    u. **termsPage** Stránka s podmínkami použití před keycloak loginem, viz [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
 
     v. **adminClientUrl** url admin klienta
 
