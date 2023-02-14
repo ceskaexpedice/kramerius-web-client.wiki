@@ -73,9 +73,12 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     q. **licences**  Nastavení licencí, viz [Konfigurace licencí](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-licenc%C3%AD)
 
-    r. **auth** Viz níž [Konfigurace přihlášení](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-přihlášení)
+    r. **auth** Viz níž [Konfigurace přihlášení](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-přihlášení-k5)
 
     s. **version** (5|7) verze Krameria, výchozí hodnota 5, v případě Krameira 7, zadejte 7
+    t. *** keycloak *** [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
+    u. *** termsPage *** Stránka s podmínkami použití před keycloak loginen, viz [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
+    v. *** adminClientUrl *** url admin klienta
 
 ### Cookie lišta
 Pro aktivaci Cookie lišty je potřeba nastavit `APP_GLOBAL.cookiebar: true`
@@ -168,7 +171,24 @@ Jednotlivé akce
 * selection - tlačítko pro výběr textu na stránce
 * crop - tlačítko pro výřez obrázku
 
-### Konfigurace přihlášení
+### Konfigurace keycloaku (K7)
+Příklad
+```
+...
+keycloak: {
+   baseUrl: 'https://login-eosc.k7-test.mzk.cz',
+   secret: 'XXXXXXXXXXXXXXXXXXXXX',
+   clientId: 'krameriusClient',
+   realm: 'kramerius'
+},
+termsPage: {
+   cs: '/assets/shared/terms.cs.html',
+   en: '/assets/shared/terms.en.html',
+},
+...
+```
+
+### Konfigurace přihlášení (K5)
 Příklad
 ```
 auth: {
