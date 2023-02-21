@@ -51,8 +51,8 @@ var APP_GLOBAL = {
         loginUrl: 'https://dnnt.mzk.cz/podminky-zpristupneni'
       },
       licences: {
-        access: 'login',
         dnnto: {
+          access: 'login',
           label: {
             cs: 'Díla nedostupná na trhu',
             en: 'Out of Commerce Works'
