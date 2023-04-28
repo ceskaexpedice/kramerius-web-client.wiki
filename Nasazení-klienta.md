@@ -2,7 +2,7 @@
 
 ## Instalace
 1. Stáhněte zip archiv
-[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.4.0/kramerius-web-client.zip)
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/releases/download/v2.4.7/kramerius-web-client.zip)
 
 2. Obsah archivu nahrajte do složky, na kterou máte nasměrovaný web server s doménou pro klienta.
 
@@ -175,15 +175,11 @@ Jednotlivé akce
 * crop - tlačítko pro výřez obrázku
 
 ### Konfigurace keycloaku (K7)
+Keycloak konfigurace přesunuta do jádra. V klientovi se jen nastaví, že se má používat keycloak autentizace.
 Příklad
 ```
 ...
-keycloak: {
-   baseUrl: 'https://login-eosc.k7-test.mzk.cz',
-   secret: 'XXXXXXXXXXXXXXXXXXXXX',
-   clientId: 'krameriusClient',
-   realm: 'kramerius'
-},
+keycloak: true,
 termsPage: {
    cs: '/assets/shared/terms.cs.html',
    en: '/assets/shared/terms.en.html',
