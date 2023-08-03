@@ -241,5 +241,5 @@ _private: {
   }
 }
 ```
-Vzorové texty pro obecné licence (private, DNNT online a DNNT terminál) jsou k dispozici v dokumentu [zde](https://docs.google.com/document/d/11AW8T6Z4bNzegz-SP3Jpsp-kvWp-MlIc0h6jZH1OhWc/edit?usp=sharing). 
+Vzorové texty pro obecné licence (private, DNNT online a DNNT terminál) jsou k dispozici v dokumentu [zde](https://docs.google.com/document/d/11AW8T6Z4bNzegz-SP3Jpsp-kvWp-MlIc0h6jZH1OhWc/edit?usp=sharing) a nebo rozepsané na githubu ceskaexpedice/kramerius [zde](https://github.com/ceskaexpedice/kramerius/wiki/Licence).
 
