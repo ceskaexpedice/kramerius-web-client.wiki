@@ -182,11 +182,22 @@ Příklad
 ...
 keycloak: true,
 termsPage: {
-   cs: '/assets/shared/terms.cs.html',
-   en: '/assets/shared/terms.en.html',
+  cs: '/assets/shared/terms/terms.cs.html',
+  en: '/assets/shared/terms/terms.en.html'
+},
+termsPage2: {
+  cs: '/assets/shared/terms/terms2.cs.html',
+  en: '/assets/shared/terms/terms2.en.html'
+},
+termsUrl: {
+  cs: 'https://kramerius.k7-test.mzk.cz/assets/shared/terms/terms_of_use.html',
+  en: 'https://kramerius.k7-test.mzk.cz/assets/shared/terms/terms_of_use.html?lang=en'
 },
 ...
 ```
+Volitelně je možné zadat `termsPage2`, které se zobrazí pod odsouhlasení podmínek a tlačítko přihlášení.
+
+Pokud je uvedeno termsUrl, se u souhlasu s podmínkami v textu "Souhlasím s podmínkami použití" změní text "podmínkami použití" na odkaz vedoucí na uvedené url.
 
 ### Konfigurace přihlášení (K5)
 Příklad
