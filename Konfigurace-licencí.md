@@ -35,64 +35,119 @@ var APP_GLOBAL = {
     {
       title: 'Moravská zemská knihovna',
       code: "mzk",
-      logo: 'https://dnnt.mzk.cz/assets/shared/logo.png',
-      url: 'https://dnnt.mzk.cz',
+      version: 7,
+      logo: 'https://registr.digitalniknihovna.cz/libraries/mzk/logo',
+      url: 'https://k7-api.k7-test.mzk.cz',
+      adminClientUrl: 'https://k7-admin.k7-test.mzk.cz/',
+      keycloak: true,
+      termsPage: {
+        cs: '/assets/shared/terms/terms.cs.html',
+        en: '/assets/shared/terms/terms.en.html'
+      },
+      termsPage2: {
+        cs: '/assets/shared/terms/terms2.cs.html',
+        en: '/assets/shared/terms/terms2.en.html'
+      },
+      termsUrl: {
+        cs: 'https://kramerius.k7-test.mzk.cz/assets/shared/terms/terms_of_use.html',
+        en: 'https://kramerius.k7-test.mzk.cz/assets/shared/terms/terms_of_use.html?lang=en'
+      },
+      ignorePolicyFlag: false,
       iiif: true,
-      richCollections: true,
-      joinedDoctypes: true,
-      lemmatization: false,
       mapSearch: true,
-      customRightMessage: true,
-      doctypes: ['monograph', 'periodical', 'map', 'graphic', 'archive', 'manuscript', 'oldprintomnibusvolume'],
-      filters: ['access', 'licences', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages'],
-      hiddenLocks: false,
-      auth: {
-        logoutUrl: 'https://dnnt.mzk.cz/Shibboleth.sso/Logout',
-        loginUrl: 'https://dnnt.mzk.cz/podminky-zpristupneni'
+      doctypes: ['monograph', 'periodical', 'graphic', 'map', 'sheetmusic', 'soundrecording', 'archive', 'manuscript', 'collection'],
+      filters: ['accessibility', 'licences', 'doctypes', 'authors', 'keywords', 'geonames', 'locations', 'languages'],
+      copyrightedText: {
+        cs: '/assets/shared/licences/copyright.cs.html',
+        en: '/assets/shared/licences/copyright.en.html'
       },
       licences: {
         dnnto: {
           access: 'login',
           label: {
-            cs: 'Díla nedostupná na trhu',
-            en: 'Out of Commerce Works'
+            cs: 'Díla nedostupná na trhu - online',
+            en: 'Out of Commerce Works - online'
           },
           message: {
             cs: '/assets/shared/licences/dnnto.cs.html',
-            en: '/assets/shared/licences/dnnto.en.html'
+            en: '/assets/shared/licences/dnnto.en.html',
           },
-          image: '/assets/img/license_dnnto.png',
-          web: 'https://dnnt.cz',
+          message2: {
+            cs: '/assets/shared/licences/dnnto2.cs.html',
+            en: '/assets/shared/licences/dnnto2.en.html',
+
+          },
+          message3: {
+            cs: '/assets/shared/licences/dnnto3.cs.html',
+            en: '/assets/shared/licences/dnnto3.en.html',
+          },
+          instruction: {
+            cs: '/assets/shared/licences/dnnto.instruction.cs.html',
+            en: '/assets/shared/licences/dnnto.instruction.en.html',
+          },
           bar: true,
           actions: {
-            pdf: true,
-            print: true,
-            jpeg: true,
-            text: true,
+            pdf: false,
+            print: false,
+            jpeg: false,
+            text: false,
             citation: true,
             metadata: true,
             share: true,
-            selection: true,
-            crop: true
+            selection: false,
+            crop: false
           },
+          image: '/assets/img/license_dnnto.png', 
+          web: 'https://dnnt.cz',
           watermark: {
             defaultText: 'DNNT',
             color: 'rgba(0, 0, 0, 0.3)',
             fontSize: 16,
-            rowCount: 3,
-            colCount: 5,
-            probability: 75
+            rowCount: 0,
+            colCount: 0,
+            probability: 0
+          }
+        },
+        onsite: {
+          access: 'terminal',
+          label: {
+            cs: 'Studovna',
+            en: 'Studovna'
+          },
+          message: {
+            cs: '/assets/shared/licences/onsite.cs.html',
+            en: '/assets/shared/licences/onsite.en.html'
+          },
+          instruction: {
+            cs: '/assets/shared/licences/onsite.instruction.cs.html',
+            en: '/assets/shared/licences/onsite.instruction.en.html',
+          },
+          bar: false,
+          actions: {
+            pdf: false,
+            print: false,
+            jpeg: false,
+            text: false,
+            citation: true,
+            metadata: true,
+            share: true,
+            selection: true,
+            crop: false
           }
         },
         _private: {
           access: 'terminal',
           label: {
-            cs: 'Dokument není veřejně dostupný',
-            en: 'The document is not publicly accessible'
+            cs: 'Pouze v MZK',
+            en: 'Only in MZK'
           },
           message: {
             cs: '/assets/shared/licences/_private.cs.html',
             en: '/assets/shared/licences/_private.en.html'
+          },
+          instruction: {
+            cs: '/assets/shared/licences/_private.instruction.cs.html',
+            en: '/assets/shared/licences/_private.instruction.en.html',
           }
         }
       }
@@ -140,6 +195,18 @@ dnnto: {
     cs: '/assets/shared/licences/dnnto.cs.html',
     en: '/assets/shared/licences/dnnto.en.html'
   },
+  message2: {
+    cs: '/assets/shared/licences/dnnto2.cs.html',
+    en: '/assets/shared/licences/dnnto2.en.html'
+  },
+  message3: {
+    cs: '/assets/shared/licences/dnnto3.cs.html',
+    en: '/assets/shared/licences/dnnto3.en.html'
+  },
+  instruction: {
+    cs: '/assets/shared/licences/dnnto.instruction.cs.html',
+    en: '/assets/shared/licences/dnnto.instruction.en.html'
+  },
   image: '/assets/img/license_dnnto.png',
   web: 'https://dnnt.cz',
   bar: true,
@@ -167,7 +234,10 @@ dnnto: {
 Jednotlivé parametry
 * access - typ licence, jedna z 'open', 'login', 'terminal' (Veřejné, Po přihlášení, V knihovně)
 * label - název licence v češtině a angličtině
-* message - odkaz na html hlášk licence v češtině a angličtině
+* message - odkazy na text licence v html pro případ, že uživatel není přihlášený a nemá přístup k licenci
+* message2 - odkazy na text licence v html pro případ, že uživatel je přihlášený a nemá přístup k licenci
+* message3 - odkazy na text licence v html pro případ, že uživatel má přístup k licenci
+* instruction - odkazy na krátky text licence v html pro zobrazení jednořádkových instrukcí
 * bar - zobrazení lišty v prohlížečce
 * image - obrázek uplatněné licence v podrobnostech
 * web - odkaz při prokliku z obrázků uplatněné licence v podrobnostech
