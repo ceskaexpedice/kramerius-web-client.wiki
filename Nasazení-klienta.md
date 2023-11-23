@@ -40,49 +40,62 @@ Pokud má klient přístup k více Krameriům, pak např. http://kramerius.rycht
 22. **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
 
-    a. **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna'
+    * **title** Titulek na hlavní stránce a v navbaru, např. 'Moravská zemská knihovna', viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#logo-title-subtitle)
+
+    * **titles** Stejně jako **title** slouží jako titulek na hlavní stránce a v navbaru, ale lze lokalizovat, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#logo-title-subtitle)
     
-    b. **subtitle** Podtitulek na hlavní stránce, např. 'Digitální knihovna Kramerius'
-
-    c. **code** Kód Krameria použitý v režimu více Krameriů, např. 'mzk'
-
-    d. **logo** Logo v navbaru, např. 'http://registr.digitalniknihovna.cz/libraries/mzk/logo'
-
-    e. **logoHome** Logo na hlavní stránce (pokud není použito, použije se **logo**)
-
-    f. **url** Url Krameria, např. 'https://kramerius.mzk.cz'
-
-    g. **richCollections** (true|false) Vlastní stránka pro seznam sbírek (vyžaduje přidělení obrázků a popisů ke sbírkám).
-
-    h. **joinedDoctypes** (true|false) Pokud máte solr ve verzi 6 a vyšší, pak _true_, jinak _false_.
+    * **subtitle** Podtitulek na hlavní stránce, např. 'Digitální knihovna Kramerius', viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#logo-title-subtitle)
     
-    i. **lemmatization** (true|false) Kramerius podporuje lemmatizaci.
+    * **subtitles** Stejně jako **subtitle** slouží jako podtitulek na hlavní stránce, ale lze lokalizovat, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#logo-title-subtitle) 
+
+    * **code** Kód Krameria použitý v režimu více Krameriů, např. 'mzk'
+
+    * **logo** Logo v navbaru, např. 'http://registr.digitalniknihovna.cz/libraries/mzk/logo'
+
+    * **logoHome** Logo na hlavní stránce (pokud není použito, použije se **logo**)
+
+    * **url** Url Krameria, např. 'https://kramerius.mzk.cz'
+
+    * **richCollections** (true|false) Vlastní stránka pro seznam sbírek (vyžaduje přidělení obrázků a popisů ke sbírkám).
+
+    * **joinedDoctypes** (true|false) Pokud máte solr ve verzi 6 a vyšší, pak _true_, jinak _false_.
     
-    j. **iiif** (true|false) Kramerius podporuje IIIF Image API.
+    * **lemmatization** (true|false) Kramerius podporuje lemmatizaci.
+    
+    * **iiif** (true|false) Kramerius podporuje IIIF Image API.
 
-    k. **customRightMessage** (true|false) Používat *rightMsg* hlášku z Krameria u neveřejného dokumentu.
+    * **customRightMessage** (true|false) Používat *rightMsg* hlášku z Krameria u neveřejného dokumentu.
 
-    l. **doctypes** seznam typů dokumentu u hledání, např. ['monograph', 'periodical', 'map', 'sheetmusic']
+    * **doctypes** seznam typů dokumentu u hledání, např. ['monograph', 'periodical', 'map', 'sheetmusic']
 
-    m. **filters** , seznam polí které lze procházet a filtrovat, např. ['access', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
+    * **filters** , seznam polí které lze procházet a filtrovat, např. ['access', 'doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages']
 
-    n. **originLink**  (true|false) Odkaz na **Původ titulu**
+    * **originLink**  (true|false) Odkaz na **Původ titulu**
 
-    o. **hiddenLocks**  (true|false) Schování zámečků
+    * **hiddenLocks**  (true|false) Schování zámečků
 
-    p. **mapSearch**  (true|false) viz níž [Hledání přes pozici na podkladové mapě](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#hled%C3%A1n%C3%AD-p%C5%99es-pozici-na-podkladov%C3%A9-map%C4%9B)
+    * **mapSearch**  (true|false) viz níž [Hledání přes pozici na podkladové mapě](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#hled%C3%A1n%C3%AD-p%C5%99es-pozici-na-podkladov%C3%A9-map%C4%9B)
 
-    q. **licences**  Nastavení licencí, viz [Konfigurace licencí](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-licenc%C3%AD)
+    * **licences**  Nastavení licencí, viz [Konfigurace licencí](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-licenc%C3%AD)
 
-    r. **auth** Viz níž [Konfigurace přihlášení](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-přihlášení-k5)
+    * **auth** Viz níž [Konfigurace přihlášení](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-přihlášení-k5)
 
-    s. **version** (5|7) verze Krameria, výchozí hodnota 5, v případě Krameira 7, zadejte 7
+    * **version** (5|7) verze Krameria, výchozí hodnota 5, v případě Krameira 7, zadejte 7
 
-    t. **keycloak** [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
+    * **keycloak** [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
 
-    u. **termsPage** Stránka s podmínkami použití před keycloak loginem, viz [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
+    * **termsPage** Stránka s podmínkami použití před keycloak loginem, viz [Konfigurace keycloaku](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#konfigurace-keycloaku-k7)
 
-    v. **adminClientUrl** url admin klienta
+    * **adminClientUrl** url admin klienta
+
+    * **folders** Uživatelské seznamy
+
+    * **curatorListsCardsVertical** (true|false) Vzhled kurátorských karet, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#logo-title-subtitle)
+
+    * **curatorLists** Kurátorské seznamy, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#logo-title-subtitle)
+
+    * **curatorKeywords** Kurátorská klíčová slova, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#logo-title-subtitle)
+
 
 ### Cookie lišta
 Pro aktivaci Cookie lišty je potřeba nastavit `APP_GLOBAL.cookiebar: true`
@@ -212,7 +225,6 @@ Použití společně s licencemi, viz [Konfigurace licencí](https://github.com/
 
 ### Příklad konfigurace
 
-```
 var APP_GLOBAL = {
   share_url: "https://kramerius.mzk.cz/uuid/${UUID}",
   ga: "ABC",
