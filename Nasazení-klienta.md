@@ -90,11 +90,11 @@ Každý Kramerius v seznamu je definovaný následujícími atributy.
 
     * **folders** Uživatelské seznamy
 
-    * **curatorListsCardsVertical** (true|false) Vzhled kurátorských karet, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#logo-title-subtitle)
+    * **curatorListsCardsVertical** (true|false) Vzhled kurátorských karet, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#kur%C3%A1torsk%C3%A9-seznamy-vzhled-karet-na-%C3%BAvodn%C3%AD-stran%C4%9B)
 
-    * **curatorLists** Kurátorské seznamy, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#logo-title-subtitle)
+    * **curatorLists** Kurátorské seznamy, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#kur%C3%A1torsk%C3%A9-seznamy-vzhled-karet-na-%C3%BAvodn%C3%AD-stran%C4%9B)
 
-    * **curatorKeywords** Kurátorská klíčová slova, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#logo-title-subtitle)
+    * **curatorKeywords** Kurátorská klíčová slova, viz [Konfigurace hlavní strany](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Konfigurace-%C3%BAvodn%C3%AD-strany#kur%C3%A1torsk%C3%A1-kl%C3%AD%C4%8Dov%C3%A1-slova)
 
 
 ### Cookie lišta
