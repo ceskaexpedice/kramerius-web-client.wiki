@@ -95,6 +95,3 @@ curatorLists: [
     ...
 ]
 ```
-
-## Karty - Navštívené / Nejnovější / Doporučené 
-
