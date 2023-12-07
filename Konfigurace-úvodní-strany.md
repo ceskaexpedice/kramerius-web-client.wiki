@@ -10,9 +10,9 @@ Nastavení úvodní strany Krameria lze pro konkrétní knihovnu nastavit v **AP
 
 **subtitle** - podnázev bez rozlišení jazyka
 ```
-logo: 'https://kramerius.k7-test.mzk.cz/assets/shared/img/logo_mzk.png',
-title: 'Moravská zemská knihovna K7',
-subtitle: 'Knihy. Noviny. Časopisy. Mapy. Noty. Obrázky. Fotografie.'
+logo: 'https://registr.digitalniknihovna.cz/libraries/mzk/logo',
+title: 'Moravská zemská knihovna',
+subtitle: '"Knihy. Noviny. Časopisy. Mapy. Noty. Obrázky. Fotografie."',
 ```
 **titles** - hlavní název s rozlišením jazyka, v případě použití titles není potřeba mít **title**
 
