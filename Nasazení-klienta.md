@@ -34,7 +34,7 @@ Pokud má klient přístup k více Krameriům, pak např. https://www.digitalnik
 * **APP_GLOBAL.defaultLanguage** výchozí jazyk, např. 'cs'
 * **APP_GLOBAL.languages** seznamu dostupných jazyků, např. ['cs', 'en', 'de', 'sk']
 * **APP_GLOBAL.googleMapsApiKey** Google Maps API Key, viz níž [Hledání přes pozici na podkladové mapě](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#hled%C3%A1n%C3%AD-p%C5%99es-pozici-na-podkladov%C3%A9-map%C4%9B)
-* **APP_GLOBAL.cookiebar** (true|false) Povolit/zakázat Cookie lištu, viz níž [Cookie lišta](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta/_edit#cookie-li%C5%A1ta)
+* **APP_GLOBAL.cookiebar** (true|false) Povolit/zakázat Cookie lištu, viz níž [Cookie lišta](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#cookie-li%C5%A1ta)
 * **APP_GLOBAL.citationServiceUrl** URL citační služby. Pokud není uvedena, použije se výchozí https://citace.kramerius.cloud
 * **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
@@ -102,8 +102,6 @@ Pro aktivaci Cookie lišty je potřeba nastavit `APP_GLOBAL.cookiebar: true`
 Potom se bude používat Google Analytics pouze až potom, co uživatel dá souhlas s používání všech cookies nebo jen analytických cookies.
 
 Podobně se bude používat lokální uložiště pro uživatelské preference (jazyk, naposledy navštívené, typ zobrazení výtisků/ročníků periodika a další) až potom, co uživatel dá souhlas s používání všech cookies nebo jen preferenčních cookies.
-
-Do `APP_GLOBAL.gaCookieless` je možné nastavit sekundární Google Analytics tracker, který nepoužívá cookies a na který se budou posílat data pokud je aktivovaná Cookie lišta, ale uživatel buď odmítnul používání analytických cookies nebo ještě žádné rozhodnutí u Cookie lišty neudělal.
 
 ### Hledání přes pozici na podkladové mapě 
 Georeferencované objekty je možné vyhledat přes průnik souřadnic na výřezu zobrazené podkladové mapy.
