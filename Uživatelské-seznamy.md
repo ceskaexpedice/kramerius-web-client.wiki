@@ -74,7 +74,7 @@ Při rozkliknutí titulové úrovně periodika a zobrazení všech ročníků lz
 
 #### Sbírka
 
-V případě sbírek lze přidat pouze jednotlivé úrovně sbírek, tj. strukturálně nejvyšší úroveň sbírky (tato lze přidat i z výsledků vyhledávání) a pak její jednotlivé podsbírky. Pokud však uživatel potřebuje přidat jednotlivé podsbírky, je třeba podsbírku po jedné vždy samostatně rozkliknout a přidávat je přes ikonku srdíčka umístěnou v pravém panelu. V případě přidání jednotlivých dokumentů obsažených ve sbírce se uplatňuje postup popsaný u monografií, viz výše.
+V případě sbírek lze přidat pouze celé úrovně, tj. strukturálně nejvyšší aktuálně zobrazenou úroveň sbírky (takto ji lze přidat i z výsledků vyhledávání) včetně všech jejích dokumentů a podsbírek. Pokud však uživatel potřebuje přidat jednotlivé podsbírky, je třeba podsbírku po jedné vždy samostatně rozkliknout a přidávat do seznamu přes ikonku srdíčka umístěnou v pravém panelu. V případě přidání jednotlivých dokumentů obsažených ve sbírce, u kterých uživatel tento vztah nechce zachovat, se uplatňuje postup popsaný u monografií, viz výše.
 
 ![image](https://github.com/ceskaexpedice/kramerius-web-client/assets/43028501/a30dd1a1-7393-4d92-8bb3-4da7d793338d)
 
@@ -82,7 +82,7 @@ V případě sbírek lze přidat pouze jednotlivé úrovně sbírek, tj. struktu
 
 ## Práce s uživatelským seznamem
 
-Pro práci s uživatelskými seznamy je nutné vždy kliknout na kartu Seznamy, která je za všech okolností umístěná v pravé horní části obrazovky. Zde je, jak již bylo zmíněno, možné zakládat nové seznamy i dále pracovat s již existujícími, tj. dělat jednotlivé i hromadné úpravy dokumentů v rámci jednotlivého seznamu, editovat názvy sbírek či je mazat. 
+Pro práci s uživatelskými seznamy je nutné vždy kliknout na kartu Seznamy, která je za všech okolností umístěná v pravé horní části obrazovky. Zde je, jak již bylo zmíněno, možné zakládat nové seznamy i dále pracovat s již existujícími, tj. dělat jednotlivé i hromadné úpravy dokumentů v rámci jednotlivého seznamu, editovat názvy sbírek či je mazat. Od verze klienta 2.7.0 lze v rámci sbírky též vyhledávat.
 
 Dále je možné seznamy sdílet s dalšími uživateli. Registrovaný uživatel oproti neregistrovanému má možnost si zaslaný seznam uložit mezi vlastní sledované seznamy. Tyto seznamy však nejsou kolaborativní a je tedy možné je pouze prohlížet a sledovat v nich případné změny, které provedl jejich vlastník.
 
