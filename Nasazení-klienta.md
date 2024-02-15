@@ -19,6 +19,8 @@ V souboru u `/assets/shared/globals.js` nastavte proměnné
 Pokud má klient přístup k více Krameriům, pak např. https://www.digitalniknihovna.cz/${KRAMERIUS}/uuid/${UUID}
 * **APP_GLOBAL.ga4** Google Analytics 4 ID, např. 'G-XXX'
 * **APP_GLOBAL.ga4clientId** Identifikátor klientské aplikace při použití stejného GA ID pro více instalací, např. 'www.digitalniknihovna.cz'
+* **APP_GLOBAL.matomo** Matomo Tracker Url
+* **APP_GLOBAL.matomoSiteId** Matomo Site Id
 * **APP_GLOBAL.enablePeriodicalVolumesYearsLayout** (true|false) Povolit/zakázat zobrazení přes roky u seznamu ročníků
 * **APP_GLOBAL.enablePeriodicalIsssuesCalendarLayout** (true|false) Povolit/zakázat zobrazení přes kalendář u seznamu čísel
 * **APP_GLOBAL.defaultPeriodicalVolumesLayout** (grid|years) Výchozí zobrazení u seznamu ročníků
