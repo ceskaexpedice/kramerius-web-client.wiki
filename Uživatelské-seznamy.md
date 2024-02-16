@@ -130,3 +130,44 @@ Stažení CSV celého seznamu lze vyvolat kliknutím na ikonku stahovátka v too
 
 ![uživatelský seznam - ukázka staženého souboru do csv](https://github.com/ceskaexpedice/kramerius-web-client/assets/43028501/a7c48a8a-b94b-44fc-8b49-7c9efbc0519d)
 
+
+## Vyhledávání v uživatelských seznamech
+
+Od verze 2.7.1 lze vyhledávat v dokumentech zařazených do libovolného uživatelského seznamu, tj. jak seznamu vytvořeného přímo uživatelem nebo ve sledovaném sdíleném seznamu. Pro využívání funkce vyhledávání je vždy nutné být přihlášen.
+
+### Vyhledávání a filtrování
+
+Pro vyhledávání nad dokumenty ve zvoleném uživatelském seznamu (nutno označit vybraný) je třeba zvolit vyhledávací pole umístěné vlevo přímo nad soupisem sledovaných seznamů. Není možné vyhledávat nad všemi seznamy současně.
+
+
+<img width="943" alt="image" src="https://github.com/ceskaexpedice/kramerius-web-client/assets/43028501/29e1ef79-2812-40d1-92a7-9f41f8b1fb64">
+
+
+Po zadání hledaného výrazu se vyhledávání přenese do režimu standardního vyhledávání v digitální knihovně, na které je již uživatel zvyklý z běžného vyhledávání nad veškerým obsahem ve zvolené digitální knihovně. Rozdíl je zde pouze v přenesení zvoleného seznamu nad vybranou skupinu dokumentů, nad kterou se vyhledávání provádí a která se zde chová jako už přednastavený filtr. Uživatel pak může své vyhledávání upřesňovat pomocí použití dalších standardních filtrů.
+
+
+<img width="949" alt="image" src="https://github.com/ceskaexpedice/kramerius-web-client/assets/43028501/d9638a25-cc5d-4b6e-9a4b-ff07fca75326">
+
+
+### Změna vyhledávacího dotazu a rušení filtrů
+
+Pokud se uživatel rozhodne zrušit filtr ve vyhledávání s použitým vyhledávacím dotazem (tj. výraz, který původně zadal pro vyhledání ve fulltextu nad skupinou dokumentů), bude znovu přesměrován do původního uživatelského seznamu, který naposledy prohledával.
+
+
+<img width="478" alt="image" src="https://github.com/ceskaexpedice/kramerius-web-client/assets/43028501/d265ee2a-8c0a-4686-8d5c-39cd39866b11">
+
+
+Naopak, pokud při vyhledávání uživatel zruší filtr zvoleného uživatelského seznamu, zůstane ve standardním vyhledávacím režimu nad veškerými dokumenty v digitální knihovně. Ostatní použité filtry nebo hledaný výraz ve fulltextovém hledání zůstane zachován.
+
+Vyhledávání v rámci seznamu s výrazem "jezevčík"
+<img width="948" alt="image" src="https://github.com/ceskaexpedice/kramerius-web-client/assets/43028501/ebd32f7e-a2c3-4802-b651-d535f1432c6a">
+
+
+Výsledky vyhledávání po zrušení filtru na seznam "chov psů"
+<img width="945" alt="image" src="https://github.com/ceskaexpedice/kramerius-web-client/assets/43028501/7547f170-a5de-424b-99b6-281327abc71b">
+
+
+Pokud uživatel bude chtít zkusit zadat více vyhledávacích dotazů nad zvoleným seznamem, je možné vyhledávané výrazy průběžně upravovat ve vyhledávacím poli v horní části obrazovky a zahájit tak vyhledávání nad zvoleným seznamy (včetně již použitých filtrů) znovu.
+
+
+<img width="599" alt="image" src="https://github.com/ceskaexpedice/kramerius-web-client/assets/43028501/c90cdf44-25be-4a4f-98cb-30fd556b80da">
