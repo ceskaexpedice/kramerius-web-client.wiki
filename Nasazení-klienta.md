@@ -37,8 +37,8 @@ Pokud má klient přístup k více Krameriům, pak např. https://www.digitalnik
 * **APP_GLOBAL.languages** seznamu dostupných jazyků, např. ['cs', 'en', 'de', 'sk']
 * **APP_GLOBAL.googleMapsApiKey** Google Maps API Key, viz níž [Hledání přes pozici na podkladové mapě](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#hled%C3%A1n%C3%AD-p%C5%99es-pozici-na-podkladov%C3%A9-map%C4%9B)
 * **APP_GLOBAL.cookiebar** (true|false) Povolit/zakázat Cookie lištu, viz níž [Cookie lišta](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta#cookie-li%C5%A1ta)
-* **APP_GLOBAL.citationServiceUrl** URL star0 citační služby. Pokud není uvedena, použije se výchozí https://citace.kramerius.cloud
-* **APP_GLOBAL.citationService** URL staré citační služby. Pokud není uvedena, použije se výchozí 'https://citace.ceskadigitalniknihovna.cz'
+* **APP_GLOBAL.citationServiceUrl** URL staré citační služby. Pokud není uvedena, použije se výchozí https://citace.kramerius.cloud
+* **APP_GLOBAL.citationService** URL nové citační služby. Pokud není uvedena, použije se výchozí 'https://citace.ceskadigitalniknihovna.cz'
 * **APP_GLOBAL.citationServiceType ** typ citační služby 'new' | 'old', výchozí hodnota 'old'
 * **APP_GLOBAL.krameriusList** Seznam dostupných Krameriů. Pokud bude v seznamu více než jeden Kramerius, pak bude klient fungovat v režimu více Krameriů. Na Hlavní stránce půjde Kramerius vybrat přes logo a cesta url bude začínat kódem Krameria.
 Každý Kramerius v seznamu je definovaný následujícími atributy.
