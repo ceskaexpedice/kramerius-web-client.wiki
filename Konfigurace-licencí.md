@@ -2,7 +2,8 @@ Příklad kompletní konfigurace klineta
 ```
 var APP_GLOBAL = {
   share_url: "https://dnnt.mzk.cz/uuid/${UUID}",
-  ga: "UA-74530605-2",
+  ga4: 'G-3DSV45X30Q', 
+  ga4clientId: 'novadigitalniknihovna.cz',
   enablePeriodicalVolumesYearsLayout: true,
   enablePeriodicalIsssuesCalendarLayout: true,
   defaultPeriodicalVolumesLayout: "years",
