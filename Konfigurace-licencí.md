@@ -1,4 +1,4 @@
-Příklad kompletní konfigurace klineta
+Příklad kompletní konfigurace klienta
 ```
 var APP_GLOBAL = {
   share_url: "https://dnnt.mzk.cz/uuid/${UUID}",
